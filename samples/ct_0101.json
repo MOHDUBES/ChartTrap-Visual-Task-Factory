@@ -1,0 +1,69 @@
+{
+  "id": "ct_0101",
+  "seed": 420174,
+  "image_path": "samples/ct_0101.png",
+  "render_spec_path": "samples/ct_0101.render_spec.json",
+  "domain": "sales",
+  "chart_type": "multi_line",
+  "question_type": "rank_order",
+  "question": "In 'Product Line Units Sold vs. Discount Rate', rank the series in 'Feb' from highest to lowest. Answer as a comma-separated list of series names.",
+  "answer": [
+    "Gamma Pro",
+    "Epsilon Edge",
+    "Beta Core",
+    "Eta Shield",
+    "Alpha Suite"
+  ],
+  "answer_display": "Gamma Pro > Epsilon Edge > Beta Core > Eta Shield > Alpha Suite",
+  "answer_type": "rank_list",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Gamma Pro",
+    "Epsilon Edge",
+    "Beta Core",
+    "Eta Shield",
+    "Alpha Suite"
+  ],
+  "target_categories": [
+    "Feb"
+  ],
+  "metadata": {
+    "mode": "rank_series",
+    "cat_idx": 1
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 5,
+    "difficulty_score": 0.388,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": [
+      "Gamma Pro",
+      "Epsilon Edge",
+      "Beta Core",
+      "Eta Shield",
+      "Alpha Suite"
+    ],
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0423,
+    "pixel_check_details": "Checked 25 elements via OpenCV pixel calibration; max_rel_error=0.0423 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: logarithmic y-axis compressing large values; 40-degree rotated x-axis labels; dense 5-series chart."
+}

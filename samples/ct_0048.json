@@ -1,0 +1,54 @@
+{
+  "id": "ct_0048",
+  "seed": 420087,
+  "image_path": "samples/ct_0048.png",
+  "render_spec_path": "samples/ct_0048.render_spec.json",
+  "domain": "health",
+  "chart_type": "stacked_bar",
+  "question_type": "stacked_segment_value",
+  "question": "In the stacked bar chart 'Outpatient Visit Volume by Department', what is the individual value (segment height, not cumulative total) of 'Riverside' in 'Primary Care'? Answer with a number (k).",
+  "answer": 94.0,
+  "answer_display": "94.0",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "Riverside"
+  ],
+  "target_categories": [
+    "Primary Care"
+  ],
+  "metadata": {
+    "series_idx": 2,
+    "cat_idx": 3,
+    "mode": "segment"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": true,
+    "num_series": 3,
+    "difficulty_score": 0.353,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 94.0,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0583,
+    "pixel_check_details": "Checked 12 elements via OpenCV pixel calibration; max_rel_error=0.0583 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: no numeric data labels on marks; Gaussian blur, noise, and JPEG compression artifacts; compact 7.5pt axis and tick typography."
+}

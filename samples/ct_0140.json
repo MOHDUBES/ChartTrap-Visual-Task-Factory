@@ -1,0 +1,56 @@
+{
+  "id": "ct_0140",
+  "seed": 420267,
+  "image_path": "samples/ct_0140.png",
+  "render_spec_path": "samples/ct_0140.render_spec.json",
+  "domain": "health",
+  "chart_type": "line",
+  "question_type": "percent_change",
+  "question": "In 'Clinical Trial Enrollment by Cohort', what is the percentage change from 'Jan' to 'Jul'? Answer with a number (e.g., 25.0 for +25%, -10.5 for -10.5%).",
+  "answer": 1072.24,
+  "answer_display": "1072.24%",
+  "answer_type": "numeric",
+  "tolerance": 0.04,
+  "tolerance_abs_floor": 1.0,
+  "target_series": [
+    "Valley Care"
+  ],
+  "target_categories": [
+    "Jan",
+    "Jul"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx_1": 0,
+    "cat_idx_2": 6,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": true,
+    "num_series": 1,
+    "difficulty_score": 0.624,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 1072.24,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0163,
+    "pixel_check_details": "Checked 7 elements via OpenCV pixel calibration; max_rel_error=0.0163 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: logarithmic y-axis compressing large values; 40-degree rotated x-axis labels; no numeric data labels on marks; Gaussian blur, noise, and JPEG compression artifacts; compact 7.5pt axis and tick typography."
+}

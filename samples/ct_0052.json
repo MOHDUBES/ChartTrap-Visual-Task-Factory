@@ -1,0 +1,54 @@
+{
+  "id": "ct_0052",
+  "seed": 420091,
+  "image_path": "samples/ct_0052.png",
+  "render_spec_path": "samples/ct_0052.render_spec.json",
+  "domain": "sales",
+  "chart_type": "line",
+  "question_type": "value_read",
+  "question": "In 'Monthly Pipeline Conversion by Channel', what is the bookings for 'Jan'? Answer with a number ($K).",
+  "answer": 56.4,
+  "answer_display": "56.4",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "Zeta Analytics"
+  ],
+  "target_categories": [
+    "Jan"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx": 0,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.2,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 56.4,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0016,
+    "pixel_check_details": "Checked 7 elements via OpenCV pixel calibration; max_rel_error=0.0016 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: 40-degree rotated x-axis labels; no numeric data labels on marks."
+}

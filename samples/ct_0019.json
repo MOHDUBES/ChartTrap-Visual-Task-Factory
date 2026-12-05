@@ -1,0 +1,55 @@
+{
+  "id": "ct_0019",
+  "seed": 420038,
+  "image_path": "samples/ct_0019.png",
+  "render_spec_path": "samples/ct_0019.render_spec.json",
+  "domain": "health",
+  "chart_type": "grouped_bar",
+  "question_type": "ratio",
+  "question": "In 'Diagnostic Turnaround & Throughput', what is the ratio for 'Summit Health' of 'Cardiology' to 'Orthopedics' ('Cardiology' divided by 'Orthopedics')? Answer with a decimal number.",
+  "answer": 0.687,
+  "answer_display": "0.69",
+  "answer_type": "numeric",
+  "tolerance": 0.03,
+  "tolerance_abs_floor": 0.05,
+  "target_series": [
+    "Summit Health"
+  ],
+  "target_categories": [
+    "Cardiology",
+    "Orthopedics"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx_1": 1,
+    "cat_idx_2": 4
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 3,
+    "difficulty_score": 0.282,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 0.687,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0163,
+    "pixel_check_details": "Checked 18 elements via OpenCV pixel calibration; max_rel_error=0.0163 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; no numeric data labels on marks."
+}

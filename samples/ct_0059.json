@@ -1,0 +1,63 @@
+{
+  "id": "ct_0059",
+  "seed": 420107,
+  "image_path": "samples/ct_0059.png",
+  "render_spec_path": "samples/ct_0059.render_spec.json",
+  "domain": "sales",
+  "chart_type": "grouped_bar",
+  "question_type": "rank_order",
+  "question": "In 'Monthly Pipeline Conversion by Channel', rank the series in 'Self-Serve' from highest to lowest. Answer as a comma-separated list of series names.",
+  "answer": [
+    "Epsilon Edge",
+    "Zeta Analytics",
+    "Theta Sync"
+  ],
+  "answer_display": "Epsilon Edge > Zeta Analytics > Theta Sync",
+  "answer_type": "rank_list",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Epsilon Edge",
+    "Zeta Analytics",
+    "Theta Sync"
+  ],
+  "target_categories": [
+    "Self-Serve"
+  ],
+  "metadata": {
+    "mode": "rank_series",
+    "cat_idx": 3
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 3,
+    "difficulty_score": 0.471,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": [
+      "Epsilon Edge",
+      "Zeta Analytics",
+      "Theta Sync"
+    ],
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0057,
+    "pixel_check_details": "Checked 15 elements via OpenCV pixel calibration; max_rel_error=0.0057 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: perceptually similar color shades across series; missing horizontal gridlines; no numeric data labels on marks; compact 7.5pt axis and tick typography."
+}

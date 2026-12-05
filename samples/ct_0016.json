@@ -1,0 +1,54 @@
+{
+  "id": "ct_0016",
+  "seed": 420034,
+  "image_path": "samples/ct_0016.png",
+  "render_spec_path": "samples/ct_0016.render_spec.json",
+  "domain": "health",
+  "chart_type": "stacked_bar",
+  "question_type": "stacked_segment_value",
+  "question": "In the stacked bar chart 'Hospital Readmission & Bed Utilization', what is the individual value (segment height, not cumulative total) of 'Harbor Med' in 'Cardiology'? Answer with a number (cases).",
+  "answer": 28.1,
+  "answer_display": "28.1",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "Harbor Med"
+  ],
+  "target_categories": [
+    "Cardiology"
+  ],
+  "metadata": {
+    "series_idx": 1,
+    "cat_idx": 3,
+    "mode": "segment"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 3,
+    "difficulty_score": 0.482,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 28.1,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0798,
+    "pixel_check_details": "Checked 18 elements via OpenCV pixel calibration; max_rel_error=0.0798 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: 40-degree rotated x-axis labels; perceptually similar color shades across series; missing horizontal gridlines; Gaussian blur, noise, and JPEG compression artifacts."
+}

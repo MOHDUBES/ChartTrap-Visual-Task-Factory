@@ -1,0 +1,55 @@
+{
+  "id": "ct_0085",
+  "seed": 420151,
+  "image_path": "samples/ct_0085.png",
+  "render_spec_path": "samples/ct_0085.render_spec.json",
+  "domain": "finance",
+  "chart_type": "multi_line",
+  "question_type": "crossing_point",
+  "question": "In 'Quarterly Operating Margin & Expense Breakdown', in which fiscal period does 'LATAM' overtake 'EMEA'? Answer with the exact fiscal period label.",
+  "answer": "Q4 '25",
+  "answer_display": "Q4 '25",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "LATAM",
+    "EMEA"
+  ],
+  "target_categories": [
+    "Q4 '25"
+  ],
+  "metadata": {
+    "series_a_idx": 0,
+    "series_b_idx": 1,
+    "cat_idx": 7
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.459,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Q4 '25",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0045,
+    "pixel_check_details": "Checked 16 elements via OpenCV pixel calibration; max_rel_error=0.0045 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: 40-degree rotated x-axis labels; missing horizontal gridlines; no numeric data labels on marks; Gaussian blur, noise, and JPEG compression artifacts."
+}

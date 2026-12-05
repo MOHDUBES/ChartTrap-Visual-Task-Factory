@@ -1,0 +1,55 @@
+{
+  "id": "ct_0141",
+  "seed": 420269,
+  "image_path": "samples/ct_0141.png",
+  "render_spec_path": "samples/ct_0141.render_spec.json",
+  "domain": "health",
+  "chart_type": "multi_line",
+  "question_type": "crossing_point",
+  "question": "In 'Vaccination Coverage vs. Incidence Rate', in which month does 'Metro General' overtake 'Valley Care'? Answer with the exact month label.",
+  "answer": "Feb",
+  "answer_display": "Feb",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Metro General",
+    "Valley Care"
+  ],
+  "target_categories": [
+    "Feb"
+  ],
+  "metadata": {
+    "series_a_idx": 4,
+    "series_b_idx": 1,
+    "cat_idx": 1
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": true,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 7,
+    "difficulty_score": 0.729,
+    "difficulty_tier": "hard"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Feb",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.042,
+    "pixel_check_details": "Checked 56 elements via OpenCV pixel calibration; max_rel_error=0.0420 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: perceptually similar color shades across series; legend positioned outside the main plot area; missing horizontal gridlines; no numeric data labels on marks; Gaussian blur, noise, and JPEG compression artifacts; dense 7-series chart."
+}

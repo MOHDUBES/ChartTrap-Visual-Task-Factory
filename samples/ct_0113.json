@@ -1,0 +1,55 @@
+{
+  "id": "ct_0113",
+  "seed": 420196,
+  "image_path": "samples/ct_0113.png",
+  "render_spec_path": "samples/ct_0113.render_spec.json",
+  "domain": "finance",
+  "chart_type": "bar",
+  "question_type": "ratio",
+  "question": "In 'Regional Capital Allocation vs. Return', what is the ratio of 'Advisory' to 'Cloud Infra' ('Advisory' divided by 'Cloud Infra')? Answer with a decimal number.",
+  "answer": 0.397,
+  "answer_display": "0.40",
+  "answer_type": "numeric",
+  "tolerance": 0.03,
+  "tolerance_abs_floor": 0.05,
+  "target_series": [
+    "Mid-Market"
+  ],
+  "target_categories": [
+    "Advisory",
+    "Cloud Infra"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx_1": 3,
+    "cat_idx_2": 2
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 1,
+    "difficulty_score": 0.212,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 0.397,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.019,
+    "pixel_check_details": "Checked 4 elements via OpenCV pixel calibration; max_rel_error=0.0190 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: no numeric data labels on marks; compact 7.5pt axis and tick typography."
+}

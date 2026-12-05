@@ -1,0 +1,149 @@
+{
+  "task_id": "ct_0092",
+  "chart_type": "line",
+  "is_donut": false,
+  "image_path": "samples/ct_0092.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    552.5
+  ],
+  "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+  ],
+  "x_tick_labels": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+  ],
+  "x_tick_positions_px": [
+    139.09,
+    334.55,
+    530.0,
+    725.45,
+    920.91
+  ],
+  "y_ticks": [
+    20.0,
+    50.0,
+    100.0,
+    200.0,
+    500.0,
+    1000.0
+  ],
+  "y_tick_positions_px": [
+    527.48,
+    442.43,
+    378.09,
+    313.74,
+    228.69,
+    164.35
+  ],
+  "y_lim": [
+    15.275,
+    1915.8
+  ],
+  "y_scale": "log",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "LATAM",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        1236.0,
+        30.0,
+        23.5,
+        24.2,
+        661.0
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          144.68
+        ],
+        [
+          334.55,
+          489.85
+        ],
+        [
+          530.0,
+          512.51
+        ],
+        [
+          725.45,
+          509.79
+        ],
+        [
+          920.91,
+          202.78
+        ]
+      ],
+      "bar_boxes_px": []
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": false,
+  "legend_bbox_px": null,
+  "label_bboxes_px": [
+    [
+      119.09,
+      564.17,
+      159.09,
+      575.97
+    ],
+    [
+      314.55,
+      564.17,
+      354.55,
+      575.97
+    ],
+    [
+      510.0,
+      564.17,
+      550.0,
+      575.97
+    ],
+    [
+      705.45,
+      564.17,
+      745.45,
+      575.97
+    ],
+    [
+      900.91,
+      564.17,
+      940.91,
+      575.97
+    ]
+  ],
+  "font_size_pt": 7.5,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 1,
+    "difficulty_score": 0.518,
+    "difficulty_tier": "medium"
+  }
+}

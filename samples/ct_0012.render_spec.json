@@ -1,0 +1,153 @@
+{
+  "task_id": "ct_0012",
+  "chart_type": "line",
+  "is_donut": false,
+  "image_path": "samples/ct_0012.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    552.5
+  ],
+  "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+  ],
+  "x_tick_labels": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+  ],
+  "x_tick_positions_px": [
+    139.09,
+    334.55,
+    530.0,
+    725.45,
+    920.91
+  ],
+  "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0,
+    70.0
+  ],
+  "y_tick_positions_px": [
+    552.5,
+    492.74,
+    432.98,
+    373.21,
+    313.45,
+    253.69,
+    193.93,
+    134.17
+  ],
+  "y_lim": [
+    0.0,
+    75.048
+  ],
+  "y_scale": "linear",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "Beta Core",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        63.6,
+        49.2,
+        44.8,
+        40.8,
+        25.7
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          172.42
+        ],
+        [
+          334.55,
+          258.47
+        ],
+        [
+          530.0,
+          284.77
+        ],
+        [
+          725.45,
+          308.67
+        ],
+        [
+          920.91,
+          398.91
+        ]
+      ],
+      "bar_boxes_px": []
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": true,
+  "legend_bbox_px": null,
+  "label_bboxes_px": [
+    [
+      119.09,
+      564.17,
+      159.09,
+      575.97
+    ],
+    [
+      314.55,
+      564.17,
+      354.55,
+      575.97
+    ],
+    [
+      510.0,
+      564.17,
+      550.0,
+      575.97
+    ],
+    [
+      705.45,
+      564.17,
+      745.45,
+      575.97
+    ],
+    [
+      900.91,
+      564.17,
+      940.91,
+      575.97
+    ]
+  ],
+  "font_size_pt": 7.5,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": true,
+    "small_font": true,
+    "num_series": 1,
+    "difficulty_score": 0.353,
+    "difficulty_tier": "medium"
+  }
+}

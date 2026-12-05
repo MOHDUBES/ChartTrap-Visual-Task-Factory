@@ -1,0 +1,213 @@
+{
+  "task_id": "ct_0130",
+  "chart_type": "dual_axis",
+  "is_donut": false,
+  "image_path": "samples/ct_0130.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    880.0,
+    468.0
+  ],
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+  ],
+  "x_tick_labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+  ],
+  "x_tick_positions_px": [
+    135.45,
+    312.73,
+    490.0,
+    667.27,
+    844.55
+  ],
+  "y_ticks": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0,
+    120.0,
+    140.0
+  ],
+  "y_tick_positions_px": [
+    468.0,
+    422.16,
+    376.33,
+    330.49,
+    284.66,
+    238.82,
+    192.99,
+    147.15
+  ],
+  "y_lim": [
+    0.0,
+    158.82799999999997
+  ],
+  "y_scale": "linear",
+  "y2_ticks": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0
+  ],
+  "y2_tick_positions_px": [
+    468.0,
+    409.04,
+    350.07,
+    291.11,
+    232.14,
+    173.18,
+    114.21
+  ],
+  "y2_lim": [
+    0.0,
+    30.866
+  ],
+  "series_specs": [
+    {
+      "name": "Procedures (Summit Health)",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        110.0,
+        120.4,
+        120.7,
+        122.7,
+        134.6
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          135.45,
+          215.9
+        ],
+        [
+          312.73,
+          192.07
+        ],
+        [
+          490.0,
+          191.38
+        ],
+        [
+          667.27,
+          186.8
+        ],
+        [
+          844.55,
+          159.53
+        ]
+      ],
+      "bar_boxes_px": []
+    },
+    {
+      "name": "Occupancy Rate (Metro General)",
+      "color_hex": "#DC2626",
+      "axis": "right",
+      "values": [
+        14.5,
+        17.5,
+        22.1,
+        23.2,
+        25.3
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          135.45,
+          297.0
+        ],
+        [
+          312.73,
+          261.62
+        ],
+        [
+          490.0,
+          207.38
+        ],
+        [
+          667.27,
+          194.4
+        ],
+        [
+          844.55,
+          169.64
+        ]
+      ],
+      "bar_boxes_px": []
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": false,
+  "legend_bbox_px": [
+    146.05,
+    533.74,
+    833.95,
+    560.74
+  ],
+  "label_bboxes_px": [
+    [
+      123.95,
+      479.67,
+      146.95,
+      494.67
+    ],
+    [
+      299.13,
+      479.67,
+      326.32,
+      494.67
+    ],
+    [
+      476.0,
+      479.67,
+      504.0,
+      494.67
+    ],
+    [
+      654.27,
+      479.67,
+      680.27,
+      494.67
+    ],
+    [
+      829.05,
+      479.67,
+      860.05,
+      494.67
+    ]
+  ],
+  "font_size_pt": 10.0,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": true,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": true,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.506,
+    "difficulty_tier": "medium"
+  }
+}

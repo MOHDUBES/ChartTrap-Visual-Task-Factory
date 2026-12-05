@@ -1,0 +1,347 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="classic"] {
+  --bg: #121210;
+  --surface: #1b1b18;
+  --card: #1b1b18;
+  --card-dim: #080807;
+  --surface-2: #252520;
+  --ink: #f4f1ea;
+  --muted: #b5b0a2;
+  --accent: #3b82f6;
+  --accent-strong: #2563eb;
+  --accent-ink: #ffffff;
+  --border: #34332d;
+  --mesh-1: rgba(59, 130, 246, 0.2);
+  --mesh-2: rgba(96, 165, 250, 0.11);
+  --scrim: rgba(18, 18, 16, 0.36);
+}
+
+[data-theme="quest"] {
+  --bg: #f7f1df;
+  --surface: #fffdf6;
+  --card: #fffdf6;
+  --card-dim: #cfc19b;
+  --surface-2: #efe4c4;
+  --ink: #1f1912;
+  --muted: #5b4f3c;
+  --accent: #eab308;
+  --accent-strong: #ca8a04;
+  --accent-ink: #1f1912;
+  --border: #cbb780;
+  --mesh-1: rgba(234, 179, 8, 0.22);
+  --mesh-2: rgba(217, 119, 6, 0.12);
+  --scrim: rgba(247, 241, 223, 0.34);
+}
+
+[data-theme="crimson-ronin"] {
+  --bg: #090608;
+  --surface: #150d11;
+  --card: #160e12;
+  --card-dim: #060304;
+  --surface-2: #24141b;
+  --ink: #fbf2f3;
+  --muted: #d5aeb6;
+  --accent: #ef4444;
+  --accent-strong: #dc2626;
+  --accent-ink: #ffffff;
+  --border: #4d1b24;
+  --mesh-1: rgba(220, 38, 38, 0.26);
+  --mesh-2: rgba(185, 28, 28, 0.16);
+  --scrim: rgba(9, 6, 8, 0.44);
+}
+
+[data-theme="jade-moon"] {
+  --bg: #061417;
+  --surface: #0c2024;
+  --card: #0c2024;
+  --card-dim: #040d10;
+  --surface-2: #132e33;
+  --ink: #eefaf7;
+  --muted: #9fcac5;
+  --accent: #f5c451;
+  --accent-strong: #e0ab2b;
+  --accent-ink: #07191c;
+  --border: #1b464e;
+  --mesh-1: rgba(245, 196, 81, 0.2);
+  --mesh-2: rgba(20, 184, 166, 0.2);
+  --scrim: rgba(6, 20, 23, 0.42);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family:
+    "Space Grotesk",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color 420ms ease,
+    color 420ms ease;
+  overflow-x: clip;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.theme-transition * {
+  transition:
+    background-color 320ms ease,
+    border-color 320ms ease,
+    color 220ms ease;
+}
+
+/* Quest chunky 3D pressable button aesthetic */
+[data-theme="quest"] .theme-btn,
+[data-theme="quest"] button.bg-accent,
+[data-theme="quest"] a.bg-accent {
+  border: 2px solid #9a6700;
+  box-shadow: 0 4px 0 #b48305;
+  transition:
+    transform 110ms ease,
+    box-shadow 110ms ease,
+    background-color 220ms ease;
+}
+
+[data-theme="quest"] .theme-btn:active,
+[data-theme="quest"] button.bg-accent:active,
+[data-theme="quest"] a.bg-accent:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #b48305;
+}
+
+/* Solid 3D Cylinder Carousel */
+.c3d-stage {
+  perspective: 1600px;
+  height: 450px;
+  overflow: visible;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.c3d-ring {
+  position: relative;
+  width: var(--card-w, 320px);
+  height: 256px;
+  transform-style: preserve-3d;
+  transform: rotateY(0deg);
+}
+
+.c3d-ring.c3d-stepping {
+  transition: transform 0.8s ease-in-out;
+}
+
+.c3d-card {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.32);
+  transform: rotateY(calc(var(--i) * var(--step-deg))) translateZ(var(--radius));
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.c3d-card.c3d-front {
+  border: 1px solid var(--accent);
+  box-shadow:
+    0 14px 28px rgba(0, 0, 0, 0.4),
+    0 0 0 1px var(--accent);
+}
+
+@media (max-width: 639px) {
+  .c3d-stage {
+    height: 375px;
+  }
+  .c3d-ring {
+    height: 236px;
+  }
+}
+
+/* Two-row opposite-direction marquee */
+@keyframes marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 54s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 60s linear infinite;
+  will-change: transform;
+}
+
+.marquee-row:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Background particle & theme art animations (GPU transform/opacity only) */
+@keyframes glyph-float-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(10px, -16px, 0) rotate(4deg);
+  }
+}
+
+@keyframes ember-rise {
+  0% {
+    transform: translate3d(0, 20px, 0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.78;
+  }
+  85% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(26px, -220px, 0) scale(0.2);
+    opacity: 0;
+  }
+}
+
+@keyframes sparkle-twinkle {
+  0%,
+  100% {
+    transform: scale(0.75);
+    opacity: 0.22;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 0.85;
+  }
+}
+
+@keyframes ronin-slash-a {
+  0%,
+  72%,
+  100% {
+    opacity: 0;
+    transform: translate3d(-40px, 28px, 0) scaleX(0.75);
+  }
+  75% {
+    opacity: 0.85;
+    transform: translate3d(0, 0, 0) scaleX(1.05);
+  }
+  82% {
+    opacity: 0;
+    transform: translate3d(42px, -30px, 0) scaleX(0.9);
+  }
+}
+
+@keyframes ronin-slash-b {
+  0%,
+  36%,
+  100% {
+    opacity: 0;
+    transform: translate3d(-32px, 24px, 0);
+  }
+  40% {
+    opacity: 0.65;
+    transform: translate3d(6px, -6px, 0);
+  }
+  47% {
+    opacity: 0;
+    transform: translate3d(40px, -28px, 0);
+  }
+}
+
+@keyframes jade-dragon {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+    opacity: 0.96;
+  }
+}
+
+.animate-glyph-float-a {
+  animation: glyph-float-a 16s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-ember-rise {
+  animation: ember-rise 9s linear infinite;
+  will-change: transform, opacity;
+}
+
+.animate-sparkle-twinkle {
+  animation: sparkle-twinkle 4.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-ronin-slash-a {
+  animation: ronin-slash-a 8.5s ease-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-ronin-slash-b {
+  animation: ronin-slash-b 11s ease-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-jade-dragon {
+  animation: jade-dragon 10s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+[data-paused="true"],
+[data-paused="true"] * {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right,
+  .animate-glyph-float-a,
+  .animate-ember-rise,
+  .animate-sparkle-twinkle,
+  .animate-ronin-slash-a,
+  .animate-ronin-slash-b,
+  .animate-jade-dragon {
+    animation: none !important;
+  }
+}

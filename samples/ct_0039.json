@@ -1,0 +1,52 @@
+{
+  "id": "ct_0039",
+  "seed": 420070,
+  "image_path": "samples/ct_0039.png",
+  "render_spec_path": "samples/ct_0039.render_spec.json",
+  "domain": "health",
+  "chart_type": "scatter",
+  "question_type": "argmax",
+  "question": "In the scatter plot 'Outpatient Visit Volume by Department', which series has the highest average screened cohort? Answer with the exact series name.",
+  "answer": "Metro General",
+  "answer_display": "Metro General",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Metro General",
+    "Central ICU"
+  ],
+  "target_categories": [],
+  "metadata": {
+    "mode": "scatter_mean_extrema",
+    "extrema": "max"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.259,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Metro General",
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to scatter"
+  },
+  "visual_trap_note": "Active visual traps: perceptually similar color shades across series; no numeric data labels on marks."
+}

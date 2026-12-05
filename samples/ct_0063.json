@@ -1,0 +1,52 @@
+{
+  "id": "ct_0063",
+  "seed": 420115,
+  "image_path": "samples/ct_0063.png",
+  "render_spec_path": "samples/ct_0063.render_spec.json",
+  "domain": "finance",
+  "chart_type": "scatter",
+  "question_type": "argmax",
+  "question": "In the scatter plot 'Regional Capital Allocation vs. Return', which series has the highest average operating revenue? Answer with the exact series name.",
+  "answer": "LATAM",
+  "answer_display": "LATAM",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "LATAM",
+    "APAC"
+  ],
+  "target_categories": [],
+  "metadata": {
+    "mode": "scatter_mean_extrema",
+    "extrema": "max"
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": true,
+    "num_series": 2,
+    "difficulty_score": 0.518,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "LATAM",
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to scatter"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; no numeric data labels on marks; Gaussian blur, noise, and JPEG compression artifacts; compact 7.5pt axis and tick typography."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ct_0090",
+  "seed": 420161,
+  "image_path": "samples/ct_0090.png",
+  "render_spec_path": "samples/ct_0090.render_spec.json",
+  "domain": "health",
+  "chart_type": "dual_axis",
+  "question_type": "argmax",
+  "question": "In 'Vaccination Coverage vs. Incidence Rate', for 'Procedures (Central ICU)', which month has the highest value? Answer with the exact label.",
+  "answer": "Q3 '25",
+  "answer_display": "Q3 '25",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Procedures (Central ICU)"
+  ],
+  "target_categories": [
+    "Q3 '25"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "extrema": "max"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": true,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.553,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Q3 '25",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0133,
+    "pixel_check_details": "Checked 14 elements via OpenCV pixel calibration; max_rel_error=0.0133 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: dual left/right y-axes requiring series-to-axis matching; perceptually similar color shades across series; missing horizontal gridlines; no numeric data labels on marks."
+}

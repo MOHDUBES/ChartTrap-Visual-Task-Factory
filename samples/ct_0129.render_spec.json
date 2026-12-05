@@ -1,0 +1,180 @@
+{
+  "task_id": "ct_0129",
+  "chart_type": "bar",
+  "is_donut": false,
+  "image_path": "samples/ct_0129.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    552.5
+  ],
+  "categories": [
+    "Direct",
+    "OEM",
+    "Partner",
+    "Reseller",
+    "Marketplace"
+  ],
+  "x_tick_labels": [
+    "Direct",
+    "OEM",
+    "Partner",
+    "Reseller",
+    "Marketplace"
+  ],
+  "x_tick_positions_px": [
+    187.1,
+    358.55,
+    530.0,
+    701.45,
+    872.9
+  ],
+  "y_ticks": [
+    20.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0,
+    120.0
+  ],
+  "y_tick_positions_px": [
+    506.04,
+    437.62,
+    369.21,
+    300.79,
+    232.37,
+    163.95
+  ],
+  "y_lim": [
+    6.419999999999998,
+    137.524
+  ],
+  "y_scale": "linear",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "Beta Core",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        122.1,
+        89.7,
+        48.3,
+        25.7,
+        86.0
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          187.09,
+          156.76
+        ],
+        [
+          358.55,
+          267.6
+        ],
+        [
+          530.0,
+          409.23
+        ],
+        [
+          701.45,
+          486.54
+        ],
+        [
+          872.9,
+          280.26
+        ]
+      ],
+      "bar_boxes_px": [
+        [
+          139.09,
+          156.76,
+          235.1,
+          574.46
+        ],
+        [
+          310.54,
+          267.6,
+          406.56,
+          574.46
+        ],
+        [
+          481.99,
+          409.23,
+          578.01,
+          574.46
+        ],
+        [
+          653.44,
+          486.54,
+          749.46,
+          574.46
+        ],
+        [
+          824.9,
+          280.26,
+          920.91,
+          574.46
+        ]
+      ]
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": true,
+  "legend_bbox_px": null,
+  "label_bboxes_px": [
+    [
+      164.76,
+      564.17,
+      209.43,
+      579.17
+    ],
+    [
+      341.55,
+      564.17,
+      375.55,
+      579.17
+    ],
+    [
+      502.84,
+      564.17,
+      557.16,
+      579.17
+    ],
+    [
+      672.29,
+      564.17,
+      730.62,
+      579.17
+    ],
+    [
+      827.17,
+      564.17,
+      918.64,
+      579.17
+    ]
+  ],
+  "font_size_pt": 10.0,
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.306,
+    "difficulty_tier": "easy"
+  }
+}

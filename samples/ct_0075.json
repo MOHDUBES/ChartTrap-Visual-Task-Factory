@@ -1,0 +1,53 @@
+{
+  "id": "ct_0075",
+  "seed": 420134,
+  "image_path": "samples/ct_0075.png",
+  "render_spec_path": "samples/ct_0075.render_spec.json",
+  "domain": "sales",
+  "chart_type": "grouped_bar",
+  "question_type": "argmax",
+  "question": "In 'Monthly Pipeline Conversion by Channel', for 'Zeta Analytics', which sales channel has the highest value? Answer with the exact label.",
+  "answer": "Self-Serve",
+  "answer_display": "Self-Serve",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Zeta Analytics"
+  ],
+  "target_categories": [
+    "Self-Serve"
+  ],
+  "metadata": {
+    "series_idx": 1,
+    "extrema": "max"
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 5,
+    "difficulty_score": 0.694,
+    "difficulty_tier": "hard"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Self-Serve",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.036,
+    "pixel_check_details": "Checked 35 elements via OpenCV pixel calibration; max_rel_error=0.0360 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; 40-degree rotated x-axis labels; missing horizontal gridlines; no numeric data labels on marks; compact 7.5pt axis and tick typography; dense 5-series chart."
+}

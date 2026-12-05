@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="rmoon" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#b91c1c" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rglow" cx="76%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#450a0a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090608" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#rglow)"/>
+  <!-- Radiating light rays -->
+  <g stroke="#ef4444" stroke-opacity="0.14" stroke-width="2">
+    <line x1="1090" y1="260" x2="540" y2="20"/>
+    <line x1="1090" y1="260" x2="420" y2="210"/>
+    <line x1="1090" y1="260" x2="580" y2="480"/>
+    <line x1="1090" y1="260" x2="960" y2="-40"/>
+    <line x1="1090" y1="260" x2="1460" y2="80"/>
+    <line x1="1090" y1="260" x2="1460" y2="490"/>
+  </g>
+  <!-- Huge crimson moon -->
+  <circle cx="1090" cy="260" r="195" fill="url(#rmoon)"/>
+  <circle cx="1090" cy="260" r="158" fill="#dc2626" fill-opacity="0.32" stroke="#fca5a5" stroke-opacity="0.22" stroke-width="2"/>
+</svg>

@@ -1,0 +1,55 @@
+{
+  "id": "ct_0099",
+  "seed": 420172,
+  "image_path": "samples/ct_0099.png",
+  "render_spec_path": "samples/ct_0099.render_spec.json",
+  "domain": "sales",
+  "chart_type": "grouped_bar",
+  "question_type": "ratio",
+  "question": "In 'Monthly Pipeline Conversion by Channel', what is the ratio for 'Theta Sync' of 'Direct' to 'Inbound' ('Direct' divided by 'Inbound')? Answer with a decimal number.",
+  "answer": 0.828,
+  "answer_display": "0.83",
+  "answer_type": "numeric",
+  "tolerance": 0.03,
+  "tolerance_abs_floor": 0.05,
+  "target_series": [
+    "Theta Sync"
+  ],
+  "target_categories": [
+    "Direct",
+    "Inbound"
+  ],
+  "metadata": {
+    "series_idx": 2,
+    "cat_idx_1": 2,
+    "cat_idx_2": 3
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": true,
+    "num_series": 3,
+    "difficulty_score": 0.353,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 0.828,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0156,
+    "pixel_check_details": "Checked 15 elements via OpenCV pixel calibration; max_rel_error=0.0156 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: no numeric data labels on marks; Gaussian blur, noise, and JPEG compression artifacts; compact 7.5pt axis and tick typography."
+}

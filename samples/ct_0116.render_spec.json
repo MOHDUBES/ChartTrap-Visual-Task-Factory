@@ -1,0 +1,191 @@
+{
+  "task_id": "ct_0116",
+  "chart_type": "line",
+  "is_donut": false,
+  "image_path": "samples/ct_0116.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    552.5
+  ],
+  "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25",
+    "Q2 '25",
+    "Q3 '25",
+    "Q4 '25"
+  ],
+  "x_tick_labels": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25",
+    "Q2 '25",
+    "Q3 '25",
+    "Q4 '25"
+  ],
+  "x_tick_positions_px": [
+    139.09,
+    250.78,
+    362.47,
+    474.16,
+    585.84,
+    697.53,
+    809.22,
+    920.91
+  ],
+  "y_ticks": [
+    10.0,
+    20.0,
+    50.0,
+    100.0,
+    200.0,
+    500.0
+  ],
+  "y_tick_positions_px": [
+    512.64,
+    448.5,
+    363.71,
+    299.57,
+    235.43,
+    150.64
+  ],
+  "y_lim": [
+    6.5,
+    827.7
+  ],
+  "y_scale": "log",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "Central ICU",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        360.0,
+        17.0,
+        10.0,
+        534.0,
+        89.7,
+        116.0,
+        25.7,
+        222.0
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          181.04
+        ],
+        [
+          250.78,
+          463.54
+        ],
+        [
+          362.47,
+          512.64
+        ],
+        [
+          474.16,
+          144.55
+        ],
+        [
+          585.84,
+          309.63
+        ],
+        [
+          697.53,
+          285.84
+        ],
+        [
+          809.22,
+          425.29
+        ],
+        [
+          920.91,
+          225.77
+        ]
+      ],
+      "bar_boxes_px": []
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": false,
+  "legend_bbox_px": null,
+  "label_bboxes_px": [
+    [
+      113.59,
+      564.17,
+      164.59,
+      579.17
+    ],
+    [
+      225.28,
+      564.17,
+      276.28,
+      579.17
+    ],
+    [
+      336.97,
+      564.17,
+      387.97,
+      579.17
+    ],
+    [
+      448.66,
+      564.17,
+      499.66,
+      579.17
+    ],
+    [
+      560.34,
+      564.17,
+      611.34,
+      579.17
+    ],
+    [
+      672.03,
+      564.17,
+      723.03,
+      579.17
+    ],
+    [
+      783.72,
+      564.17,
+      834.72,
+      579.17
+    ],
+    [
+      895.41,
+      564.17,
+      946.41,
+      579.17
+    ]
+  ],
+  "font_size_pt": 10.0,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.447,
+    "difficulty_tier": "medium"
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice">
+  <!-- Rolling hill & lone swordsman looking toward the golden moon -->
+  <path d="M0 320 L0 250 Q320 205 640 245 T1140 198 Q1310 182 1440 232 L1440 320 Z" fill="#081b1f"/>
+  <path d="M0 320 L0 278 Q420 245 860 276 T1440 264 L1440 320 Z" fill="#051114"/>
+  <!-- Swordsman silhouette on the crest -->
+  <g fill="#051114">
+    <circle cx="1115" cy="144" r="8"/>
+    <path d="M1105 153 L1125 153 L1132 198 L1098 198 Z"/>
+    <line x1="1088" y1="186" x2="1146" y2="152" stroke="#f5c451" stroke-width="2" stroke-opacity="0.6"/>
+  </g>
+</svg>

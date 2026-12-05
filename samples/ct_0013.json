@@ -1,0 +1,55 @@
+{
+  "id": "ct_0013",
+  "seed": 420030,
+  "image_path": "samples/ct_0013.png",
+  "render_spec_path": "samples/ct_0013.render_spec.json",
+  "domain": "health",
+  "chart_type": "multi_line",
+  "question_type": "crossing_point",
+  "question": "In 'Outpatient Visit Volume by Department', in which month does 'Oakridge' overtake 'Northside Clinic'? Answer with the exact month label.",
+  "answer": "Apr",
+  "answer_display": "Apr",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Oakridge",
+    "Northside Clinic"
+  ],
+  "target_categories": [
+    "Apr"
+  ],
+  "metadata": {
+    "series_a_idx": 4,
+    "series_b_idx": 3,
+    "cat_idx": 3
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 6,
+    "difficulty_score": 0.376,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Apr",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0363,
+    "pixel_check_details": "Checked 36 elements via OpenCV pixel calibration; max_rel_error=0.0363 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: perceptually similar color shades across series; no numeric data labels on marks; dense 6-series chart."
+}

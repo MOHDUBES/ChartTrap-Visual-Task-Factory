@@ -1,0 +1,54 @@
+{
+  "id": "ct_0002",
+  "seed": 420002,
+  "image_path": "samples/ct_0002.png",
+  "render_spec_path": "samples/ct_0002.render_spec.json",
+  "domain": "sales",
+  "chart_type": "dual_axis",
+  "question_type": "value_read",
+  "question": "In 'Territory Quota Attainment Overview', what is the value for 'Pipeline Value (Beta Core)' in 'May' (plotted on the left y-axis)? Answer with a number ($K).",
+  "answer": 172.5,
+  "answer_display": "172.5",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "Pipeline Value (Beta Core)"
+  ],
+  "target_categories": [
+    "May"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx": 4,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": true,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": true,
+    "small_font": true,
+    "num_series": 2,
+    "difficulty_score": 0.553,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 172.5,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0223,
+    "pixel_check_details": "Checked 14 elements via OpenCV pixel calibration; max_rel_error=0.0223 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: dual left/right y-axes requiring series-to-axis matching; perceptually similar color shades across series; Gaussian blur, noise, and JPEG compression artifacts; compact 7.5pt axis and tick typography."
+}

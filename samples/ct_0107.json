@@ -1,0 +1,69 @@
+{
+  "id": "ct_0107",
+  "seed": 420185,
+  "image_path": "samples/ct_0107.png",
+  "render_spec_path": "samples/ct_0107.render_spec.json",
+  "domain": "finance",
+  "chart_type": "grouped_bar",
+  "question_type": "rank_order",
+  "question": "In 'Net Revenue Retention Across Segments', rank the series in 'Advisory' from highest to lowest. Answer as a comma-separated list of series names.",
+  "answer": [
+    "Enterprise",
+    "SMB",
+    "APAC",
+    "North America",
+    "Mid-Market"
+  ],
+  "answer_display": "Enterprise > SMB > APAC > North America > Mid-Market",
+  "answer_type": "rank_list",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Enterprise",
+    "SMB",
+    "APAC",
+    "North America",
+    "Mid-Market"
+  ],
+  "target_categories": [
+    "Advisory"
+  ],
+  "metadata": {
+    "mode": "rank_series",
+    "cat_idx": 1
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 5,
+    "difficulty_score": 0.482,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": [
+      "Enterprise",
+      "SMB",
+      "APAC",
+      "North America",
+      "Mid-Market"
+    ],
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0263,
+    "pixel_check_details": "Checked 20 elements via OpenCV pixel calibration; max_rel_error=0.0263 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; 40-degree rotated x-axis labels; missing horizontal gridlines; dense 5-series chart."
+}

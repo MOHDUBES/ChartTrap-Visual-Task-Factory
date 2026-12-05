@@ -1,0 +1,53 @@
+{
+  "id": "ct_0011",
+  "seed": 420027,
+  "image_path": "samples/ct_0011.png",
+  "render_spec_path": "samples/ct_0011.render_spec.json",
+  "domain": "health",
+  "chart_type": "grouped_bar",
+  "question_type": "argmin",
+  "question": "In 'Clinical Trial Enrollment by Cohort', for 'Harbor Med', which department has the lowest value? Answer with the exact label.",
+  "answer": "Cardiology",
+  "answer_display": "Cardiology",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Harbor Med"
+  ],
+  "target_categories": [
+    "Cardiology"
+  ],
+  "metadata": {
+    "series_idx": 5,
+    "extrema": "min"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": true,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 8,
+    "difficulty_score": 0.682,
+    "difficulty_tier": "hard"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Cardiology",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0274,
+    "pixel_check_details": "Checked 48 elements via OpenCV pixel calibration; max_rel_error=0.0274 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: perceptually similar color shades across series; legend positioned outside the main plot area; missing horizontal gridlines; no numeric data labels on marks; compact 7.5pt axis and tick typography; dense 8-series chart."
+}

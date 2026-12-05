@@ -1,0 +1,54 @@
+{
+  "id": "ct_0080",
+  "seed": 420142,
+  "image_path": "samples/ct_0080.png",
+  "render_spec_path": "samples/ct_0080.render_spec.json",
+  "domain": "finance",
+  "chart_type": "stacked_bar",
+  "question_type": "stacked_segment_value",
+  "question": "In the stacked bar chart 'FY Portfolio Cash Flow by Business Unit', what is the individual value (segment height, not cumulative total) of 'APAC' in 'Advisory'? Answer with a number ($M).",
+  "answer": 93.4,
+  "answer_display": "93.4",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "APAC"
+  ],
+  "target_categories": [
+    "Advisory"
+  ],
+  "metadata": {
+    "series_idx": 1,
+    "cat_idx": 0,
+    "mode": "segment"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.341,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 93.4,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0506,
+    "pixel_check_details": "Checked 10 elements via OpenCV pixel calibration; max_rel_error=0.0506 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: 40-degree rotated x-axis labels; perceptually similar color shades across series; no numeric data labels on marks."
+}

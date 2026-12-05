@@ -1,0 +1,53 @@
+{
+  "id": "ct_0110",
+  "seed": 420192,
+  "image_path": "samples/ct_0110.png",
+  "render_spec_path": "samples/ct_0110.render_spec.json",
+  "domain": "sales",
+  "chart_type": "pie_donut",
+  "question_type": "argmin",
+  "question": "In 'Territory Quota Attainment Overview', which sales channel has the lowest value? Answer with the exact label.",
+  "answer": "Marketplace",
+  "answer_display": "Marketplace",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Bookings"
+  ],
+  "target_categories": [
+    "Marketplace"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "extrema": "min"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": true,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.353,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Marketplace",
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to pie_donut"
+  },
+  "visual_trap_note": "Active visual traps: perceptually similar color shades across series; legend positioned outside the main plot area; missing horizontal gridlines."
+}

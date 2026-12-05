@@ -1,0 +1,191 @@
+{
+  "task_id": "ct_0100",
+  "chart_type": "line",
+  "is_donut": false,
+  "image_path": "samples/ct_0100.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    507.0
+  ],
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "x_tick_labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "x_tick_positions_px": [
+    139.09,
+    250.78,
+    362.47,
+    474.16,
+    585.84,
+    697.53,
+    809.22,
+    920.91
+  ],
+  "y_ticks": [
+    20.0,
+    50.0,
+    100.0,
+    200.0,
+    500.0,
+    1000.0
+  ],
+  "y_tick_positions_px": [
+    458.48,
+    386.45,
+    331.95,
+    277.46,
+    205.43,
+    150.93
+  ],
+  "y_lim": [
+    10.790000000000001,
+    1816.6000000000001
+  ],
+  "y_scale": "log",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "Delta Cloud",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        310.0,
+        16.6,
+        103.0,
+        28.0,
+        1172.0,
+        121.0,
+        31.4,
+        920.0
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          243.01
+        ],
+        [
+          250.78,
+          473.13
+        ],
+        [
+          362.47,
+          329.63
+        ],
+        [
+          474.16,
+          432.03
+        ],
+        [
+          585.84,
+          138.45
+        ],
+        [
+          697.53,
+          316.97
+        ],
+        [
+          809.22,
+          423.02
+        ],
+        [
+          920.91,
+          157.49
+        ]
+      ],
+      "bar_boxes_px": []
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": true,
+  "legend_bbox_px": null,
+  "label_bboxes_px": [
+    [
+      111.83,
+      518.67,
+      139.09,
+      544.94
+    ],
+    [
+      220.31,
+      518.67,
+      250.78,
+      547.63
+    ],
+    [
+      331.38,
+      518.67,
+      362.47,
+      548.16
+    ],
+    [
+      444.6,
+      518.67,
+      474.16,
+      546.87
+    ],
+    [
+      552.45,
+      518.67,
+      585.84,
+      550.08
+    ],
+    [
+      669.51,
+      518.67,
+      697.53,
+      545.58
+    ],
+    [
+      785.79,
+      518.67,
+      809.22,
+      541.73
+    ],
+    [
+      888.29,
+      518.67,
+      920.91,
+      549.44
+    ]
+  ],
+  "font_size_pt": 10.0,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.529,
+    "difficulty_tier": "medium"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ct_0106",
+  "seed": 420184,
+  "image_path": "samples/ct_0106.png",
+  "render_spec_path": "samples/ct_0106.render_spec.json",
+  "domain": "sales",
+  "chart_type": "dual_axis",
+  "question_type": "percent_change",
+  "question": "In 'Annual Recurring Revenue (ARR) Trajectory', what is the percentage change for 'Win Rate (Eta Shield)' from 'Q1 '24' to 'Q4 '25'? Answer with a number (e.g., 25.0 for +25%, -10.5 for -10.5%).",
+  "answer": -58.76,
+  "answer_display": "-58.76%",
+  "answer_type": "numeric",
+  "tolerance": 0.04,
+  "tolerance_abs_floor": 1.0,
+  "target_series": [
+    "Win Rate (Eta Shield)"
+  ],
+  "target_categories": [
+    "Q1 '24",
+    "Q4 '25"
+  ],
+  "metadata": {
+    "series_idx": 1,
+    "cat_idx_1": 0,
+    "cat_idx_2": 7,
+    "axis": "right"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": true,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.294,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": -58.76,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0032,
+    "pixel_check_details": "Checked 16 elements via OpenCV pixel calibration; max_rel_error=0.0032 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: dual left/right y-axes requiring series-to-axis matching; no numeric data labels on marks."
+}

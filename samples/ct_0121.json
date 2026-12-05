@@ -1,0 +1,56 @@
+{
+  "id": "ct_0121",
+  "seed": 420217,
+  "image_path": "samples/ct_0121.png",
+  "render_spec_path": "samples/ct_0121.render_spec.json",
+  "domain": "sales",
+  "chart_type": "bar",
+  "question_type": "percent_change",
+  "question": "In 'Product Line Units Sold vs. Discount Rate', what is the percentage change from 'Direct' to 'OEM'? Answer with a number (e.g., 25.0 for +25%, -10.5 for -10.5%).",
+  "answer": -99.28,
+  "answer_display": "-99.28%",
+  "answer_type": "numeric",
+  "tolerance": 0.04,
+  "tolerance_abs_floor": 1.0,
+  "target_series": [
+    "Delta Cloud"
+  ],
+  "target_categories": [
+    "Direct",
+    "OEM"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx_1": 0,
+    "cat_idx_2": 5,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 1,
+    "difficulty_score": 0.482,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": -99.28,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.022,
+    "pixel_check_details": "Checked 6 elements via OpenCV pixel calibration; max_rel_error=0.0220 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: logarithmic y-axis compressing large values; 40-degree rotated x-axis labels; missing horizontal gridlines; compact 7.5pt axis and tick typography."
+}

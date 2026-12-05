@@ -1,0 +1,53 @@
+{
+  "id": "ct_0083",
+  "seed": 420146,
+  "image_path": "samples/ct_0083.png",
+  "render_spec_path": "samples/ct_0083.render_spec.json",
+  "domain": "sales",
+  "chart_type": "grouped_bar",
+  "question_type": "argmin",
+  "question": "In 'Customer Acquisition by Funnel Stage', for 'Delta Cloud', which sales channel has the lowest value? Answer with the exact label.",
+  "answer": "Outbound",
+  "answer_display": "Outbound",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Delta Cloud"
+  ],
+  "target_categories": [
+    "Outbound"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "extrema": "min"
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": true,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 2,
+    "difficulty_score": 0.729,
+    "difficulty_tier": "hard"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Outbound",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0129,
+    "pixel_check_details": "Checked 12 elements via OpenCV pixel calibration; max_rel_error=0.0129 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; perceptually similar color shades across series; legend positioned outside the main plot area; missing horizontal gridlines; no numeric data labels on marks; compact 7.5pt axis and tick typography."
+}

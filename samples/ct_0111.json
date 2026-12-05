@@ -1,0 +1,51 @@
+{
+  "id": "ct_0111",
+  "seed": 420193,
+  "image_path": "samples/ct_0111.png",
+  "render_spec_path": "samples/ct_0111.render_spec.json",
+  "domain": "health",
+  "chart_type": "scatter",
+  "question_type": "trend_direction",
+  "question": "In the scatter plot 'Hospital Readmission & Bed Utilization', what is the correlation direction for 'Northside Clinic' between Staffing Ratio (per 10 beds) and Patient Visits? Answer with exactly one of: positive, negative, weak.",
+  "answer": "negative",
+  "answer_display": "negative",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Northside Clinic"
+  ],
+  "target_categories": [],
+  "metadata": {
+    "series_idx": 2,
+    "pearson_r": -0.964
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 8,
+    "difficulty_score": 0.235,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "negative",
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to scatter"
+  },
+  "visual_trap_note": "Active visual traps: no numeric data labels on marks; dense 8-series chart."
+}

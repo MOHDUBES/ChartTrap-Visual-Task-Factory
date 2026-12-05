@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+.next-build/
+out/
+web/out/
+web/.next/
+web/.next-build/
+
+# Environment & Secrets
+.env*
+!.env.example
+
+# Cache & Logs
+outputs/cache/
+outputs/eval_cache.json
+outputs/_tmp/
+*.log

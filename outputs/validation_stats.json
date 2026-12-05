@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "target_n": 150,
+  "attempted": 302,
+  "accepted": 150,
+  "rejected": 152,
+  "pass_rate_pct": 49.67,
+  "rejection_reasons": {
+    "Value tolerance band smaller than pixel resolution without gridlines/labels": 20,
+    "Pixel verification: element detection miss": 58,
+    "Near-tie between top/bottom two values": 14,
+    "Crossing point gap too small to resolve visually": 5,
+    "Value too close to threshold": 14,
+    "Pie/donut exact percentage value_read requires data labels on": 3,
+    "Pixel verification: calibration error > tolerance": 59,
+    "Rank order near-tie": 9,
+    "Near-tie in stacked totals": 5,
+    "Near-tie in scatter series means": 1,
+    "Pie/donut slices too close in percentage": 2
+  },
+  "spot_check_csv": "outputs/spot_check_50.csv",
+  "pixel_checked_count": 113,
+  "pixel_passed_count": 113,
+  "validated_tasks": 150,
+  "spec_rederivation_passed": 150,
+  "validation_failures": []
+}

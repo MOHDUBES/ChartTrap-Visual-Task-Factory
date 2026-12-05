@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Soft mist bands and distant teal peaks -->
+  <path d="M0 720 Q280 620 560 700 T1120 670 T1440 710 L1440 900 L0 900 Z" fill="#0d2b30" fill-opacity="0.48"/>
+  <ellipse cx="420" cy="660" rx="440" ry="34" fill="#2dd4bf" fill-opacity="0.06"/>
+  <ellipse cx="1060" cy="590" rx="480" ry="40" fill="#2dd4bf" fill-opacity="0.06"/>
+</svg>

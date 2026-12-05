@@ -1,0 +1,54 @@
+{
+  "id": "ct_0108",
+  "seed": 420186,
+  "image_path": "samples/ct_0108.png",
+  "render_spec_path": "samples/ct_0108.render_spec.json",
+  "domain": "finance",
+  "chart_type": "line",
+  "question_type": "value_read",
+  "question": "In 'Debt-to-EBITDA & Liquidity Performance', what is the capital expenditure for 'Q3 '24'? Answer with a number ($M).",
+  "answer": 166.2,
+  "answer_display": "166.2",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "North America"
+  ],
+  "target_categories": [
+    "Q3 '24"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx": 2,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.0,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 166.2,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0017,
+    "pixel_check_details": "Checked 6 elements via OpenCV pixel calibration; max_rel_error=0.0017 (tol=0.0600)"
+  },
+  "visual_trap_note": "Clean baseline chart with full gridlines and clear distinct colors."
+}

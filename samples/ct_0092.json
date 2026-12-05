@@ -1,0 +1,54 @@
+{
+  "id": "ct_0092",
+  "seed": 420163,
+  "image_path": "samples/ct_0092.png",
+  "render_spec_path": "samples/ct_0092.render_spec.json",
+  "domain": "finance",
+  "chart_type": "line",
+  "question_type": "trend_direction",
+  "question": "In 'Quarterly Operating Margin & Expense Breakdown', what is the overall trend direction from 'Q1 '24' to 'Q1 '25'? Answer with exactly one of: increasing, decreasing, volatile.",
+  "answer": "volatile",
+  "answer_display": "volatile",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "LATAM"
+  ],
+  "target_categories": [
+    "Q1 '24",
+    "Q1 '25"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 1,
+    "difficulty_score": 0.518,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "volatile",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0132,
+    "pixel_check_details": "Checked 5 elements via OpenCV pixel calibration; max_rel_error=0.0132 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: logarithmic y-axis compressing large values; missing horizontal gridlines; no numeric data labels on marks; compact 7.5pt axis and tick typography."
+}

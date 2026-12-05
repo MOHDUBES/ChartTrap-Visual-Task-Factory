@@ -1,0 +1,57 @@
+{
+  "id": "ct_0086",
+  "seed": 420153,
+  "image_path": "samples/ct_0086.png",
+  "render_spec_path": "samples/ct_0086.render_spec.json",
+  "domain": "health",
+  "chart_type": "pie_donut",
+  "question_type": "count_above_threshold",
+  "question": "In 'Vaccination Coverage vs. Incidence Rate', how many data points are strictly greater than 18.0 %? Answer with an integer.",
+  "answer": 3.0,
+  "answer_display": "3",
+  "answer_type": "numeric",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Procedures"
+  ],
+  "target_categories": [
+    "Radiology",
+    "Primary Care",
+    "Neurology",
+    "Emergency",
+    "Oncology"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "threshold": 18.0
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.235,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 3.0,
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to pie_donut"
+  },
+  "visual_trap_note": "Active visual traps: missing horizontal gridlines; no numeric data labels on marks."
+}

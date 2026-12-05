@@ -1,0 +1,56 @@
+{
+  "id": "ct_0118",
+  "seed": 420206,
+  "image_path": "samples/ct_0118.png",
+  "render_spec_path": "samples/ct_0118.render_spec.json",
+  "domain": "health",
+  "chart_type": "pie_donut",
+  "question_type": "difference",
+  "question": "In 'Clinical Trial Enrollment by Cohort', what is the difference between 'Orthopedics' and 'Radiology' ('Orthopedics' minus 'Radiology')? Answer with a number (%).",
+  "answer": 16.1,
+  "answer_display": "16.1",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "Admissions"
+  ],
+  "target_categories": [
+    "Orthopedics",
+    "Radiology"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx_1": 1,
+    "cat_idx_2": 3,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.235,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 16.1,
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to pie_donut"
+  },
+  "visual_trap_note": "Active visual traps: missing horizontal gridlines; no numeric data labels on marks."
+}

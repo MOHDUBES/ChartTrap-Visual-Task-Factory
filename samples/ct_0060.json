@@ -1,0 +1,53 @@
+{
+  "id": "ct_0060",
+  "seed": 420108,
+  "image_path": "samples/ct_0060.png",
+  "render_spec_path": "samples/ct_0060.render_spec.json",
+  "domain": "finance",
+  "chart_type": "line",
+  "question_type": "argmax",
+  "question": "In 'Net Revenue Retention Across Segments', which fiscal period has the highest value? Answer with the exact label.",
+  "answer": "Q4 '25",
+  "answer_display": "Q4 '25",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "EMEA"
+  ],
+  "target_categories": [
+    "Q4 '25"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "extrema": "max"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.0,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Q4 '25",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0021,
+    "pixel_check_details": "Checked 8 elements via OpenCV pixel calibration; max_rel_error=0.0021 (tol=0.0600)"
+  },
+  "visual_trap_note": "Clean baseline chart with full gridlines and clear distinct colors."
+}

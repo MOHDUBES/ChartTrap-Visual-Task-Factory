@@ -1,0 +1,152 @@
+{
+  "task_id": "ct_0001",
+  "chart_type": "bar",
+  "is_donut": false,
+  "image_path": "samples/ct_0001.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    552.5
+  ],
+  "categories": [
+    "Neurology",
+    "Pediatrics",
+    "Emergency",
+    "Primary Care"
+  ],
+  "x_tick_labels": [
+    "Neurology",
+    "Pediatrics",
+    "Emergency",
+    "Primary Care"
+  ],
+  "x_tick_positions_px": [
+    200.58,
+    420.19,
+    639.81,
+    859.42
+  ],
+  "y_ticks": [
+    10.0,
+    20.0
+  ],
+  "y_tick_positions_px": [
+    427.91,
+    276.42
+  ],
+  "y_lim": [
+    5.654999999999999,
+    44.019999999999996
+  ],
+  "y_scale": "log",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "Harbor Med",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        28.4,
+        19.4,
+        18.6,
+        8.7
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          200.58,
+          199.78
+        ],
+        [
+          420.19,
+          283.08
+        ],
+        [
+          639.8,
+          292.28
+        ],
+        [
+          859.42,
+          458.35
+        ]
+      ],
+      "bar_boxes_px": [
+        [
+          139.09,
+          199.78,
+          262.07,
+          504175.36
+        ],
+        [
+          358.7,
+          283.08,
+          481.69,
+          504175.36
+        ],
+        [
+          578.31,
+          292.28,
+          701.3,
+          504175.36
+        ],
+        [
+          797.93,
+          458.35,
+          920.91,
+          504175.36
+        ]
+      ]
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": true,
+  "legend_bbox_px": null,
+  "label_bboxes_px": [
+    [
+      162.25,
+      564.17,
+      238.92,
+      579.17
+    ],
+    [
+      383.96,
+      564.17,
+      456.43,
+      579.17
+    ],
+    [
+      597.44,
+      564.17,
+      682.17,
+      579.17
+    ],
+    [
+      811.21,
+      564.17,
+      907.62,
+      579.17
+    ]
+  ],
+  "font_size_pt": 10.0,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.188,
+    "difficulty_tier": "easy"
+  }
+}

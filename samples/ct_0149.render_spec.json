@@ -1,0 +1,224 @@
+{
+  "task_id": "ct_0149",
+  "chart_type": "multi_line",
+  "is_donut": false,
+  "image_path": "samples/ct_0149.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    552.5
+  ],
+  "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+  ],
+  "x_tick_labels": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25"
+  ],
+  "x_tick_positions_px": [
+    139.09,
+    334.55,
+    530.0,
+    725.45,
+    920.91
+  ],
+  "y_ticks": [
+    20.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0
+  ],
+  "y_tick_positions_px": [
+    478.23,
+    399.05,
+    319.87,
+    240.69,
+    161.52
+  ],
+  "y_lim": [
+    1.2399999999999949,
+    114.528
+  ],
+  "y_scale": "linear",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "Delta Cloud",
+      "color_hex": "#1E3A8A",
+      "axis": "left",
+      "values": [
+        86.5,
+        89.0,
+        96.0,
+        90.3,
+        86.7
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          214.96
+        ],
+        [
+          334.55,
+          205.06
+        ],
+        [
+          530.0,
+          177.35
+        ],
+        [
+          725.45,
+          199.92
+        ],
+        [
+          920.91,
+          214.17
+        ]
+      ],
+      "bar_boxes_px": []
+    },
+    {
+      "name": "Theta Sync",
+      "color_hex": "#1D4ED8",
+      "axis": "left",
+      "values": [
+        101.2,
+        93.4,
+        88.3,
+        71.9,
+        52.3
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          156.76
+        ],
+        [
+          334.55,
+          187.64
+        ],
+        [
+          530.0,
+          207.83
+        ],
+        [
+          725.45,
+          272.76
+        ],
+        [
+          920.91,
+          350.36
+        ]
+      ],
+      "bar_boxes_px": []
+    },
+    {
+      "name": "Gamma Pro",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        41.2,
+        38.8,
+        37.5,
+        31.9,
+        17.9
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          394.3
+        ],
+        [
+          334.55,
+          403.8
+        ],
+        [
+          530.0,
+          408.95
+        ],
+        [
+          725.45,
+          431.12
+        ],
+        [
+          920.91,
+          486.54
+        ]
+      ],
+      "bar_boxes_px": []
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": false,
+  "legend_bbox_px": [
+    810.09,
+    111.5,
+    952.5,
+    183.5
+  ],
+  "label_bboxes_px": [
+    [
+      113.59,
+      564.17,
+      164.59,
+      579.17
+    ],
+    [
+      309.05,
+      564.17,
+      360.05,
+      579.17
+    ],
+    [
+      504.5,
+      564.17,
+      555.5,
+      579.17
+    ],
+    [
+      699.95,
+      564.17,
+      750.95,
+      579.17
+    ],
+    [
+      895.41,
+      564.17,
+      946.41,
+      579.17
+    ]
+  ],
+  "font_size_pt": 10.0,
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 3,
+    "difficulty_score": 0.424,
+    "difficulty_tier": "medium"
+  }
+}

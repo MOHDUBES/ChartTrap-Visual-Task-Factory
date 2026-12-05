@@ -1,0 +1,55 @@
+{
+  "id": "ct_0029",
+  "seed": 420052,
+  "image_path": "samples/ct_0029.png",
+  "render_spec_path": "samples/ct_0029.render_spec.json",
+  "domain": "health",
+  "chart_type": "multi_line",
+  "question_type": "crossing_point",
+  "question": "In 'Outpatient Visit Volume by Department', in which month does 'Harbor Med' overtake 'Riverside'? Answer with the exact month label.",
+  "answer": "Q1 '25",
+  "answer_display": "Q1 '25",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Harbor Med",
+    "Riverside"
+  ],
+  "target_categories": [
+    "Q1 '25"
+  ],
+  "metadata": {
+    "series_a_idx": 4,
+    "series_b_idx": 1,
+    "cat_idx": 4
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 5,
+    "difficulty_score": 0.4,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Q1 '25",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0161,
+    "pixel_check_details": "Checked 25 elements via OpenCV pixel calibration; max_rel_error=0.0161 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: perceptually similar color shades across series; Gaussian blur, noise, and JPEG compression artifacts; dense 5-series chart."
+}

@@ -1,0 +1,204 @@
+{
+  "task_id": "ct_0121",
+  "chart_type": "bar",
+  "is_donut": false,
+  "image_path": "samples/ct_0121.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    507.0
+  ],
+  "categories": [
+    "Direct",
+    "Outbound",
+    "Marketplace",
+    "Self-Serve",
+    "Reseller",
+    "OEM"
+  ],
+  "x_tick_labels": [
+    "Direct",
+    "Outbound",
+    "Marketplace",
+    "Self-Serve",
+    "Reseller",
+    "OEM"
+  ],
+  "x_tick_positions_px": [
+    178.46,
+    319.08,
+    459.69,
+    600.31,
+    740.92,
+    881.54
+  ],
+  "y_ticks": [
+    10.0,
+    20.0,
+    50.0,
+    100.0,
+    200.0,
+    500.0,
+    1000.0,
+    2000.0
+  ],
+  "y_tick_positions_px": [
+    466.21,
+    420.39,
+    359.83,
+    314.01,
+    268.19,
+    207.63,
+    161.81,
+    115.99
+  ],
+  "y_lim": [
+    5.3950000000000005,
+    2397.85
+  ],
+  "y_scale": "log",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "Delta Cloud",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        1149.0,
+        58.2,
+        41.0,
+        1547.0,
+        185.0,
+        8.3
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          178.47,
+          152.63
+        ],
+        [
+          319.08,
+          349.79
+        ],
+        [
+          459.69,
+          372.94
+        ],
+        [
+          600.31,
+          132.97
+        ],
+        [
+          740.92,
+          273.35
+        ],
+        [
+          881.53,
+          478.53
+        ]
+      ],
+      "bar_boxes_px": [
+        [
+          139.09,
+          152.63,
+          217.84,
+          152818.48
+        ],
+        [
+          279.71,
+          349.79,
+          358.45,
+          152818.48
+        ],
+        [
+          420.32,
+          372.94,
+          499.06,
+          152818.48
+        ],
+        [
+          560.94,
+          132.97,
+          639.68,
+          152818.48
+        ],
+        [
+          701.55,
+          273.35,
+          780.29,
+          152818.48
+        ],
+        [
+          842.16,
+          478.53,
+          920.91,
+          152818.48
+        ]
+      ]
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": true,
+  "legend_bbox_px": null,
+  "label_bboxes_px": [
+    [
+      143.49,
+      518.67,
+      178.46,
+      550.69
+    ],
+    [
+      264.12,
+      518.67,
+      319.08,
+      567.68
+    ],
+    [
+      395.74,
+      518.67,
+      459.69,
+      575.28
+    ],
+    [
+      546.61,
+      518.67,
+      600.31,
+      566.63
+    ],
+    [
+      697.86,
+      518.67,
+      740.92,
+      557.7
+    ],
+    [
+      853.27,
+      518.67,
+      881.54,
+      545.06
+    ]
+  ],
+  "font_size_pt": 7.5,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 1,
+    "difficulty_score": 0.482,
+    "difficulty_tier": "medium"
+  }
+}

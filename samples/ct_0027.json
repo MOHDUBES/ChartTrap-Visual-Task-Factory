@@ -1,0 +1,59 @@
+{
+  "id": "ct_0027",
+  "seed": 420048,
+  "image_path": "samples/ct_0027.png",
+  "render_spec_path": "samples/ct_0027.render_spec.json",
+  "domain": "health",
+  "chart_type": "grouped_bar",
+  "question_type": "count_above_threshold",
+  "question": "In 'Clinical Trial Enrollment by Cohort', how many data points in 'Harbor Med' are strictly greater than 66.0 cases? Answer with an integer.",
+  "answer": 4.0,
+  "answer_display": "4",
+  "answer_type": "numeric",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Harbor Med"
+  ],
+  "target_categories": [
+    "Primary Care",
+    "Cardiology",
+    "Radiology",
+    "Orthopedics",
+    "Neurology",
+    "Emergency",
+    "Oncology"
+  ],
+  "metadata": {
+    "series_idx": 2,
+    "threshold": 66.0
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 3,
+    "difficulty_score": 0.141,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 4.0,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0251,
+    "pixel_check_details": "Checked 21 elements via OpenCV pixel calibration; max_rel_error=0.0251 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: Gaussian blur, noise, and JPEG compression artifacts."
+}

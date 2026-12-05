@@ -1,0 +1,53 @@
+{
+  "id": "ct_0065",
+  "seed": 420123,
+  "image_path": "samples/ct_0065.png",
+  "render_spec_path": "samples/ct_0065.render_spec.json",
+  "domain": "finance",
+  "chart_type": "bar",
+  "question_type": "argmin",
+  "question": "In 'Quarterly Operating Margin & Expense Breakdown', which business unit has the lowest value? Answer with the exact label.",
+  "answer": "Advisory",
+  "answer_display": "Advisory",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "SMB"
+  ],
+  "target_categories": [
+    "Advisory"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "extrema": "min"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.2,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Advisory",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0095,
+    "pixel_check_details": "Checked 6 elements via OpenCV pixel calibration; max_rel_error=0.0095 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: 40-degree rotated x-axis labels; no numeric data labels on marks."
+}

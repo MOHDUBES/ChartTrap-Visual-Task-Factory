@@ -1,0 +1,53 @@
+{
+  "id": "ct_0057",
+  "seed": 420105,
+  "image_path": "samples/ct_0057.png",
+  "render_spec_path": "samples/ct_0057.render_spec.json",
+  "domain": "health",
+  "chart_type": "bar",
+  "question_type": "argmax",
+  "question": "In 'Vaccination Coverage vs. Incidence Rate', which department has the highest value? Answer with the exact label.",
+  "answer": "Cardiology",
+  "answer_display": "Cardiology",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Metro General"
+  ],
+  "target_categories": [
+    "Cardiology"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "extrema": "max"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.235,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Cardiology",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0195,
+    "pixel_check_details": "Checked 4 elements via OpenCV pixel calibration; max_rel_error=0.0195 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: missing horizontal gridlines; no numeric data labels on marks."
+}

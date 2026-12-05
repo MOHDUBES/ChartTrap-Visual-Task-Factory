@@ -1,0 +1,57 @@
+{
+  "id": "ct_0134",
+  "seed": 420253,
+  "image_path": "samples/ct_0134.png",
+  "render_spec_path": "samples/ct_0134.render_spec.json",
+  "domain": "finance",
+  "chart_type": "pie_donut",
+  "question_type": "count_above_threshold",
+  "question": "In 'Regional Capital Allocation vs. Return', how many data points are strictly greater than 16.0 %? Answer with an integer.",
+  "answer": 3.0,
+  "answer_display": "3",
+  "answer_type": "numeric",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Net Profit"
+  ],
+  "target_categories": [
+    "Lending",
+    "Advisory",
+    "Cloud Infra",
+    "FX Desk",
+    "Custody"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "threshold": 16.0
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.118,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 3.0,
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to pie_donut"
+  },
+  "visual_trap_note": "Active visual traps: missing horizontal gridlines."
+}

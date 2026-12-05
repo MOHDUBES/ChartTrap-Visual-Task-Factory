@@ -1,0 +1,287 @@
+{
+  "task_id": "ct_0072",
+  "chart_type": "stacked_bar",
+  "is_donut": false,
+  "image_path": "samples/ct_0072.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    507.0
+  ],
+  "categories": [
+    "Neurology",
+    "Primary Care",
+    "Orthopedics",
+    "Emergency",
+    "Radiology",
+    "Pediatrics"
+  ],
+  "x_tick_labels": [
+    "Neurology",
+    "Primary Care",
+    "Orthopedics",
+    "Emergency",
+    "Radiology",
+    "Pediatrics"
+  ],
+  "x_tick_positions_px": [
+    178.46,
+    319.08,
+    459.69,
+    600.31,
+    740.92,
+    881.54
+  ],
+  "y_ticks": [
+    0.0,
+    25.0,
+    50.0,
+    75.0,
+    100.0,
+    125.0,
+    150.0,
+    175.0
+  ],
+  "y_tick_positions_px": [
+    507.0,
+    451.59,
+    396.19,
+    340.78,
+    285.37,
+    229.97,
+    174.56,
+    119.15
+  ],
+  "y_lim": [
+    0.0,
+    181.838
+  ],
+  "y_scale": "linear",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "Summit Health",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        20.8,
+        85.1,
+        51.5,
+        29.7,
+        76.1,
+        58.9
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          178.47,
+          460.9
+        ],
+        [
+          319.08,
+          318.4
+        ],
+        [
+          459.69,
+          392.86
+        ],
+        [
+          600.31,
+          441.18
+        ],
+        [
+          740.92,
+          338.34
+        ],
+        [
+          881.53,
+          376.46
+        ]
+      ],
+      "bar_boxes_px": [
+        [
+          139.09,
+          460.9,
+          217.84,
+          507.0
+        ],
+        [
+          279.71,
+          318.4,
+          358.45,
+          507.0
+        ],
+        [
+          420.32,
+          392.86,
+          499.06,
+          507.0
+        ],
+        [
+          560.94,
+          441.18,
+          639.68,
+          507.0
+        ],
+        [
+          701.55,
+          338.34,
+          780.29,
+          507.0
+        ],
+        [
+          842.16,
+          376.46,
+          920.91,
+          507.0
+        ]
+      ]
+    },
+    {
+      "name": "Riverside",
+      "color_hex": "#DC2626",
+      "axis": "left",
+      "values": [
+        78.2,
+        30.0,
+        25.3,
+        21.4,
+        78.0,
+        93.8
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          178.47,
+          287.59
+        ],
+        [
+          319.08,
+          251.91
+        ],
+        [
+          459.69,
+          336.79
+        ],
+        [
+          600.31,
+          393.75
+        ],
+        [
+          740.92,
+          165.47
+        ],
+        [
+          881.53,
+          168.58
+        ]
+      ],
+      "bar_boxes_px": [
+        [
+          139.09,
+          287.59,
+          217.84,
+          460.9
+        ],
+        [
+          279.71,
+          251.91,
+          358.45,
+          318.4
+        ],
+        [
+          420.32,
+          336.79,
+          499.06,
+          392.86
+        ],
+        [
+          560.94,
+          393.75,
+          639.68,
+          441.18
+        ],
+        [
+          701.55,
+          165.47,
+          780.29,
+          338.34
+        ],
+        [
+          842.16,
+          168.58,
+          920.91,
+          376.46
+        ]
+      ]
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": false,
+  "legend_bbox_px": [
+    784.5,
+    111.5,
+    952.5,
+    161.0
+  ],
+  "label_bboxes_px": [
+    [
+      110.09,
+      518.67,
+      178.46,
+      579.44
+    ],
+    [
+      235.58,
+      518.67,
+      319.08,
+      592.13
+    ],
+    [
+      379.57,
+      518.67,
+      459.69,
+      589.29
+    ],
+    [
+      525.76,
+      518.67,
+      600.31,
+      584.62
+    ],
+    [
+      674.84,
+      518.67,
+      740.92,
+      577.51
+    ],
+    [
+      816.38,
+      518.67,
+      881.54,
+      576.74
+    ]
+  ],
+  "font_size_pt": 10.0,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.318,
+    "difficulty_tier": "easy"
+  }
+}

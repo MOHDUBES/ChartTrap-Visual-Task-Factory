@@ -1,0 +1,53 @@
+{
+  "id": "ct_0133",
+  "seed": 420251,
+  "image_path": "samples/ct_0133.png",
+  "render_spec_path": "samples/ct_0133.render_spec.json",
+  "domain": "finance",
+  "chart_type": "multi_line",
+  "question_type": "argmin",
+  "question": "In 'Quarterly Operating Margin & Expense Breakdown', for 'Enterprise', which fiscal period has the lowest value? Answer with the exact label.",
+  "answer": "Jan",
+  "answer_display": "Jan",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Enterprise"
+  ],
+  "target_categories": [
+    "Jan"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "extrema": "min"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": true,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.094,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Jan",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0035,
+    "pixel_check_details": "Checked 12 elements via OpenCV pixel calibration; max_rel_error=0.0035 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: legend positioned outside the main plot area."
+}

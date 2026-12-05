@@ -1,0 +1,53 @@
+{
+  "id": "ct_0095",
+  "seed": 420167,
+  "image_path": "samples/ct_0095.png",
+  "render_spec_path": "samples/ct_0095.render_spec.json",
+  "domain": "sales",
+  "chart_type": "scatter",
+  "question_type": "argmin",
+  "question": "In the scatter plot 'Product Line Units Sold vs. Discount Rate', which series has the lowest average pipeline value? Answer with the exact series name.",
+  "answer": "Zeta Analytics",
+  "answer_display": "Zeta Analytics",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Beta Core",
+    "Alpha Suite",
+    "Zeta Analytics"
+  ],
+  "target_categories": [],
+  "metadata": {
+    "mode": "scatter_mean_extrema",
+    "extrema": "min"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 3,
+    "difficulty_score": 0.518,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Zeta Analytics",
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to scatter"
+  },
+  "visual_trap_note": "Active visual traps: logarithmic y-axis compressing large values; missing horizontal gridlines; no numeric data labels on marks; compact 7.5pt axis and tick typography."
+}

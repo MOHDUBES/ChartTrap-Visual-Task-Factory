@@ -1,0 +1,56 @@
+{
+  "id": "ct_0149",
+  "seed": 420301,
+  "image_path": "samples/ct_0149.png",
+  "render_spec_path": "samples/ct_0149.render_spec.json",
+  "domain": "sales",
+  "chart_type": "multi_line",
+  "question_type": "percent_change",
+  "question": "In 'Customer Acquisition by Funnel Stage', what is the percentage change for 'Theta Sync' from 'Q1 '24' to 'Q1 '25'? Answer with a number (e.g., 25.0 for +25%, -10.5 for -10.5%).",
+  "answer": -48.32,
+  "answer_display": "-48.32%",
+  "answer_type": "numeric",
+  "tolerance": 0.04,
+  "tolerance_abs_floor": 1.0,
+  "target_series": [
+    "Theta Sync"
+  ],
+  "target_categories": [
+    "Q1 '24",
+    "Q1 '25"
+  ],
+  "metadata": {
+    "series_idx": 1,
+    "cat_idx_1": 0,
+    "cat_idx_2": 4,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 3,
+    "difficulty_score": 0.424,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": -48.32,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0194,
+    "pixel_check_details": "Checked 15 elements via OpenCV pixel calibration; max_rel_error=0.0194 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; perceptually similar color shades across series; no numeric data labels on marks."
+}

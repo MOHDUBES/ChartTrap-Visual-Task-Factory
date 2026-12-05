@@ -1,0 +1,51 @@
+{
+  "id": "ct_0023",
+  "seed": 420043,
+  "image_path": "samples/ct_0023.png",
+  "render_spec_path": "samples/ct_0023.render_spec.json",
+  "domain": "health",
+  "chart_type": "scatter",
+  "question_type": "count_above_threshold",
+  "question": "In the scatter plot 'Hospital Readmission & Bed Utilization', how many points belonging to 'Oakridge' have screened cohort strictly greater than 67.0 patients? Answer with an integer.",
+  "answer": 5.0,
+  "answer_display": "5",
+  "answer_type": "numeric",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Oakridge"
+  ],
+  "target_categories": [],
+  "metadata": {
+    "series_idx": 1,
+    "threshold": 67.0
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.376,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 5.0,
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to scatter"
+  },
+  "visual_trap_note": "Active visual traps: missing horizontal gridlines; no numeric data labels on marks; Gaussian blur, noise, and JPEG compression artifacts."
+}

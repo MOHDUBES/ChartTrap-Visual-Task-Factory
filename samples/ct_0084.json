@@ -1,0 +1,56 @@
+{
+  "id": "ct_0084",
+  "seed": 420147,
+  "image_path": "samples/ct_0084.png",
+  "render_spec_path": "samples/ct_0084.render_spec.json",
+  "domain": "health",
+  "chart_type": "line",
+  "question_type": "percent_change",
+  "question": "In 'Hospital Readmission & Bed Utilization', what is the percentage change from 'Jan' to 'Jun'? Answer with a number (e.g., 25.0 for +25%, -10.5 for -10.5%).",
+  "answer": 58.82,
+  "answer_display": "58.82%",
+  "answer_type": "numeric",
+  "tolerance": 0.04,
+  "tolerance_abs_floor": 1.0,
+  "target_series": [
+    "Northside Clinic"
+  ],
+  "target_categories": [
+    "Jan",
+    "Jun"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx_1": 0,
+    "cat_idx_2": 5,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.2,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 58.82,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0016,
+    "pixel_check_details": "Checked 6 elements via OpenCV pixel calibration; max_rel_error=0.0016 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: 40-degree rotated x-axis labels; no numeric data labels on marks."
+}

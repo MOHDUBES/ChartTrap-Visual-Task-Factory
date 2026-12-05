@@ -1,0 +1,51 @@
+{
+  "id": "ct_0055",
+  "seed": 420099,
+  "image_path": "samples/ct_0055.png",
+  "render_spec_path": "samples/ct_0055.render_spec.json",
+  "domain": "sales",
+  "chart_type": "scatter",
+  "question_type": "trend_direction",
+  "question": "In the scatter plot 'Customer Acquisition by Funnel Stage', what is the correlation direction for 'Delta Cloud' between Lead Response Time (hrs) and Bookings? Answer with exactly one of: positive, negative, weak.",
+  "answer": "negative",
+  "answer_display": "negative",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Delta Cloud"
+  ],
+  "target_categories": [],
+  "metadata": {
+    "series_idx": 1,
+    "pearson_r": -0.923
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.365,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "negative",
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to scatter"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; 40-degree rotated x-axis labels; no numeric data labels on marks."
+}

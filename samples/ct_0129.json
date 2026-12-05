@@ -1,0 +1,57 @@
+{
+  "id": "ct_0129",
+  "seed": 420234,
+  "image_path": "samples/ct_0129.png",
+  "render_spec_path": "samples/ct_0129.render_spec.json",
+  "domain": "sales",
+  "chart_type": "bar",
+  "question_type": "count_above_threshold",
+  "question": "In 'Product Line Units Sold vs. Discount Rate', how many data points are strictly greater than 67.0 deals? Answer with an integer.",
+  "answer": 3.0,
+  "answer_display": "3",
+  "answer_type": "numeric",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Beta Core"
+  ],
+  "target_categories": [
+    "Direct",
+    "OEM",
+    "Partner",
+    "Reseller",
+    "Marketplace"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "threshold": 67.0
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.306,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 3.0,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0052,
+    "pixel_check_details": "Checked 5 elements via OpenCV pixel calibration; max_rel_error=0.0052 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; Gaussian blur, noise, and JPEG compression artifacts."
+}

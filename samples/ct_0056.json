@@ -1,0 +1,56 @@
+{
+  "id": "ct_0056",
+  "seed": 420104,
+  "image_path": "samples/ct_0056.png",
+  "render_spec_path": "samples/ct_0056.render_spec.json",
+  "domain": "health",
+  "chart_type": "stacked_bar",
+  "question_type": "difference",
+  "question": "In 'Outpatient Visit Volume by Department', what is the signed difference in 'Valley Care' between 'Radiology' and 'Emergency' ('Radiology' minus 'Emergency')? Answer with a number.",
+  "answer": -10.7,
+  "answer_display": "-10.7",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "Valley Care"
+  ],
+  "target_categories": [
+    "Radiology",
+    "Emergency"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx_1": 3,
+    "cat_idx_2": 1,
+    "signed": true
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.118,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": -10.7,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0284,
+    "pixel_check_details": "Checked 10 elements via OpenCV pixel calibration; max_rel_error=0.0284 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: missing horizontal gridlines."
+}

@@ -1,0 +1,71 @@
+seed: 42
+num_tasks: 300
+oversample_factor: 2.5
+
+output_dir: outputs
+samples_dir: samples
+
+chart_types:
+  - bar
+  - grouped_bar
+  - stacked_bar
+  - line
+  - multi_line
+  - dual_axis
+  - pie_donut
+  - scatter
+
+question_types:
+  - value_read
+  - argmax
+  - argmin
+  - difference
+  - ratio
+  - percent_change
+  - trend_direction
+  - crossing_point
+  - rank_order
+  - count_above_threshold
+  - stacked_segment_value
+
+knobs:
+  truncated_y_axis_prob: 0.35
+  log_scale_prob: 0.15
+  dual_axis_prob: 0.15
+  rotated_labels_prob: 0.30
+  similar_palette_prob: 0.30
+  far_legend_prob: 0.30
+  gridlines_on_prob: 0.65
+  data_labels_on_prob: 0.35
+  noise_blur_jpeg_prob: 0.25
+  small_font_prob: 0.25
+  min_series: 2
+  max_series: 8
+
+render:
+  width_px: 1000
+  height_px: 650
+  dpi: 120
+  jpeg_quality_min: 42
+  jpeg_quality_max: 72
+  blur_radius_max: 1.1
+  noise_sigma_max: 7.0
+
+checks:
+  numeric_tolerance_rel: 0.02
+  numeric_tolerance_abs_floor: 0.5
+  near_tie_rel_threshold: 0.03
+  min_pixel_step_per_tick: 12.0
+  min_value_pixel_resolution: 2.0
+  pixel_check_tolerance_rel: 0.06
+  spot_check_sample_size: 50
+
+eval:
+  max_concurrency: 5
+  max_retries: 3
+  timeout_seconds: 45.0
+  cache_path: outputs/eval_cache.json
+  default_models:
+    - dry-run-strong
+    - dry-run-mid
+    - dry-run-weak

@@ -1,0 +1,338 @@
+{
+  "task_id": "ct_0109",
+  "chart_type": "multi_line",
+  "is_donut": false,
+  "image_path": "samples/ct_0109.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    552.5
+  ],
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "x_tick_labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "x_tick_positions_px": [
+    139.09,
+    295.45,
+    451.82,
+    608.18,
+    764.55,
+    920.91
+  ],
+  "y_ticks": [
+    5.0,
+    10.0,
+    20.0,
+    50.0,
+    100.0,
+    200.0,
+    500.0,
+    1000.0,
+    2000.0
+  ],
+  "y_tick_positions_px": [
+    543.74,
+    494.47,
+    445.2,
+    380.06,
+    330.8,
+    281.53,
+    216.39,
+    167.12,
+    117.85
+  ],
+  "y_lim": [
+    4.42,
+    2430.4
+  ],
+  "y_scale": "log",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "LATAM",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        1473.0,
+        51.6,
+        27.9,
+        336.0,
+        61.2,
+        30.9
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          139.59
+        ],
+        [
+          295.45,
+          377.83
+        ],
+        [
+          451.82,
+          421.53
+        ],
+        [
+          608.18,
+          244.65
+        ],
+        [
+          764.55,
+          365.7
+        ],
+        [
+          920.91,
+          414.27
+        ]
+      ],
+      "bar_boxes_px": []
+    },
+    {
+      "name": "APAC",
+      "color_hex": "#DC2626",
+      "axis": "left",
+      "values": [
+        238.0,
+        161.0,
+        9.1,
+        20.6,
+        13.7,
+        65.1
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          269.16
+        ],
+        [
+          295.45,
+          296.94
+        ],
+        [
+          451.82,
+          501.17
+        ],
+        [
+          608.18,
+          443.1
+        ],
+        [
+          764.55,
+          472.09
+        ],
+        [
+          920.91,
+          361.31
+        ]
+      ],
+      "bar_boxes_px": []
+    },
+    {
+      "name": "North America",
+      "color_hex": "#059669",
+      "axis": "left",
+      "values": [
+        129.0,
+        341.0,
+        991.0,
+        21.0,
+        142.0,
+        179.0
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          312.69
+        ],
+        [
+          295.45,
+          243.6
+        ],
+        [
+          451.82,
+          167.77
+        ],
+        [
+          608.18,
+          441.73
+        ],
+        [
+          764.55,
+          305.87
+        ],
+        [
+          920.91,
+          289.41
+        ]
+      ],
+      "bar_boxes_px": []
+    },
+    {
+      "name": "Mid-Market",
+      "color_hex": "#D97706",
+      "axis": "left",
+      "values": [
+        22.0,
+        39.5,
+        748.0,
+        1568.0,
+        14.7,
+        129.0
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          438.42
+        ],
+        [
+          295.45,
+          396.82
+        ],
+        [
+          451.82,
+          187.76
+        ],
+        [
+          608.18,
+          135.15
+        ],
+        [
+          764.55,
+          467.08
+        ],
+        [
+          920.91,
+          312.69
+        ]
+      ],
+      "bar_boxes_px": []
+    },
+    {
+      "name": "SMB",
+      "color_hex": "#7C3AED",
+      "axis": "left",
+      "values": [
+        148.0,
+        1279.0,
+        6.8,
+        1154.0,
+        95.3,
+        19.1
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          302.93
+        ],
+        [
+          295.45,
+          149.63
+        ],
+        [
+          451.82,
+          521.88
+        ],
+        [
+          608.18,
+          156.94
+        ],
+        [
+          764.55,
+          334.22
+        ],
+        [
+          920.91,
+          448.47
+        ]
+      ],
+      "bar_boxes_px": []
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": false,
+  "legend_bbox_px": [
+    825.17,
+    109.83,
+    954.17,
+    206.51
+  ],
+  "label_bboxes_px": [
+    [
+      129.59,
+      564.17,
+      148.59,
+      575.97
+    ],
+    [
+      284.77,
+      564.17,
+      306.13,
+      576.97
+    ],
+    [
+      440.82,
+      564.17,
+      462.82,
+      575.97
+    ],
+    [
+      597.68,
+      564.17,
+      618.68,
+      576.17
+    ],
+    [
+      752.55,
+      564.17,
+      776.55,
+      576.17
+    ],
+    [
+      910.91,
+      564.17,
+      930.91,
+      575.97
+    ]
+  ],
+  "font_size_pt": 7.5,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 5,
+    "difficulty_score": 0.518,
+    "difficulty_tier": "medium"
+  }
+}

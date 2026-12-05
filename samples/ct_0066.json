@@ -1,0 +1,56 @@
+{
+  "id": "ct_0066",
+  "seed": 420124,
+  "image_path": "samples/ct_0066.png",
+  "render_spec_path": "samples/ct_0066.render_spec.json",
+  "domain": "finance",
+  "chart_type": "dual_axis",
+  "question_type": "difference",
+  "question": "In 'Debt-to-EBITDA & Liquidity Performance', what is the difference for 'Cost Ratio (Enterprise)' between 'Q1 '25' and 'Q4 '24' ('Q1 '25' minus 'Q4 '24')? Answer with a number (%).",
+  "answer": 1.9,
+  "answer_display": "1.9",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "Cost Ratio (Enterprise)"
+  ],
+  "target_categories": [
+    "Q1 '25",
+    "Q4 '24"
+  ],
+  "metadata": {
+    "series_idx": 1,
+    "cat_idx_1": 4,
+    "cat_idx_2": 3,
+    "axis": "right"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": true,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": true,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 2,
+    "difficulty_score": 0.482,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 1.9,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0063,
+    "pixel_check_details": "Checked 16 elements via OpenCV pixel calibration; max_rel_error=0.0063 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: dual left/right y-axes requiring series-to-axis matching; legend positioned outside the main plot area; no numeric data labels on marks; compact 7.5pt axis and tick typography."
+}

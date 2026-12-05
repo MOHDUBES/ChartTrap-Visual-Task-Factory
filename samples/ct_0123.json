@@ -1,0 +1,55 @@
+{
+  "id": "ct_0123",
+  "seed": 420223,
+  "image_path": "samples/ct_0123.png",
+  "render_spec_path": "samples/ct_0123.render_spec.json",
+  "domain": "finance",
+  "chart_type": "grouped_bar",
+  "question_type": "ratio",
+  "question": "In 'Regional Capital Allocation vs. Return', what is the ratio for 'Public Sector' of 'Treasury' to 'Lending' ('Treasury' divided by 'Lending')? Answer with a decimal number.",
+  "answer": 0.599,
+  "answer_display": "0.60",
+  "answer_type": "numeric",
+  "tolerance": 0.03,
+  "tolerance_abs_floor": 0.05,
+  "target_series": [
+    "Public Sector"
+  ],
+  "target_categories": [
+    "Treasury",
+    "Lending"
+  ],
+  "metadata": {
+    "series_idx": 1,
+    "cat_idx_1": 4,
+    "cat_idx_2": 1
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.365,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 0.599,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0191,
+    "pixel_check_details": "Checked 10 elements via OpenCV pixel calibration; max_rel_error=0.0191 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; 40-degree rotated x-axis labels; no numeric data labels on marks."
+}

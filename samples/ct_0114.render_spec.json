@@ -1,0 +1,234 @@
+{
+  "task_id": "ct_0114",
+  "chart_type": "dual_axis",
+  "is_donut": false,
+  "image_path": "samples/ct_0114.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    880.0,
+    468.0
+  ],
+  "categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25",
+    "Q2 '25"
+  ],
+  "x_tick_labels": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25",
+    "Q2 '25"
+  ],
+  "x_tick_positions_px": [
+    135.45,
+    277.27,
+    419.09,
+    560.91,
+    702.73,
+    844.55
+  ],
+  "y_ticks": [
+    0.0,
+    25.0,
+    50.0,
+    75.0,
+    100.0,
+    125.0,
+    150.0,
+    175.0
+  ],
+  "y_tick_positions_px": [
+    468.0,
+    420.8,
+    373.61,
+    326.41,
+    279.22,
+    232.02,
+    184.82,
+    137.63
+  ],
+  "y_lim": [
+    0.0,
+    192.81199999999998
+  ],
+  "y_scale": "linear",
+  "y2_ticks": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0
+  ],
+  "y2_tick_positions_px": [
+    468.0,
+    420.26,
+    372.52,
+    324.79,
+    277.05,
+    229.31,
+    181.57,
+    133.84
+  ],
+  "y2_lim": [
+    0.0,
+    15.25
+  ],
+  "series_specs": [
+    {
+      "name": "Operating Revenue (EMEA)",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        163.4,
+        153.7,
+        135.5,
+        121.2,
+        107.4,
+        95.5
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          135.45,
+          159.53
+        ],
+        [
+          277.27,
+          177.84
+        ],
+        [
+          419.09,
+          212.2
+        ],
+        [
+          560.91,
+          239.19
+        ],
+        [
+          702.73,
+          265.24
+        ],
+        [
+          844.55,
+          287.71
+        ]
+      ],
+      "bar_boxes_px": []
+    },
+    {
+      "name": "Cost Ratio (North America)",
+      "color_hex": "#DC2626",
+      "axis": "right",
+      "values": [
+        12.5,
+        8.2,
+        6.9,
+        6.7,
+        4.9,
+        4.0
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          135.45,
+          169.64
+        ],
+        [
+          277.27,
+          272.28
+        ],
+        [
+          419.09,
+          303.3
+        ],
+        [
+          560.91,
+          308.08
+        ],
+        [
+          702.73,
+          351.04
+        ],
+        [
+          844.55,
+          372.52
+        ]
+      ],
+      "bar_boxes_px": []
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": false,
+  "legend_bbox_px": [
+    173.77,
+    555.58,
+    806.23,
+    582.58
+  ],
+  "label_bboxes_px": [
+    [
+      86.74,
+      479.67,
+      135.45,
+      523.94
+    ],
+    [
+      228.56,
+      479.67,
+      277.27,
+      523.94
+    ],
+    [
+      370.38,
+      479.67,
+      419.09,
+      523.94
+    ],
+    [
+      512.2,
+      479.67,
+      560.91,
+      523.94
+    ],
+    [
+      654.02,
+      479.67,
+      702.73,
+      523.94
+    ],
+    [
+      795.84,
+      479.67,
+      844.55,
+      523.94
+    ]
+  ],
+  "font_size_pt": 10.0,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": true,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": true,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.471,
+    "difficulty_tier": "medium"
+  }
+}

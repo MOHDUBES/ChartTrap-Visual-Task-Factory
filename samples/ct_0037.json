@@ -1,0 +1,59 @@
+{
+  "id": "ct_0037",
+  "seed": 420068,
+  "image_path": "samples/ct_0037.png",
+  "render_spec_path": "samples/ct_0037.render_spec.json",
+  "domain": "health",
+  "chart_type": "multi_line",
+  "question_type": "count_above_threshold",
+  "question": "In 'Vaccination Coverage vs. Incidence Rate', how many data points in 'Northside Clinic' are strictly greater than 102.0 patients? Answer with an integer.",
+  "answer": 4.0,
+  "answer_display": "4",
+  "answer_type": "numeric",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Northside Clinic"
+  ],
+  "target_categories": [
+    "Q1 '24",
+    "Q2 '24",
+    "Q3 '24",
+    "Q4 '24",
+    "Q1 '25",
+    "Q2 '25",
+    "Q3 '25"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "threshold": 102.0
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 2,
+    "difficulty_score": 0.259,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 4.0,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0029,
+    "pixel_check_details": "Checked 14 elements via OpenCV pixel calibration; max_rel_error=0.0029 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: perceptually similar color shades across series; no numeric data labels on marks."
+}

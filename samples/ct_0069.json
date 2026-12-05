@@ -1,0 +1,53 @@
+{
+  "id": "ct_0069",
+  "seed": 420127,
+  "image_path": "samples/ct_0069.png",
+  "render_spec_path": "samples/ct_0069.render_spec.json",
+  "domain": "finance",
+  "chart_type": "multi_line",
+  "question_type": "argmax",
+  "question": "In 'FY Portfolio Cash Flow by Business Unit', for 'North America', which fiscal period has the highest value? Answer with the exact label.",
+  "answer": "Apr",
+  "answer_display": "Apr",
+  "answer_type": "string",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "North America"
+  ],
+  "target_categories": [
+    "Apr"
+  ],
+  "metadata": {
+    "series_idx": 2,
+    "extrema": "max"
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": true,
+    "far_legend": true,
+    "gridlines_on": false,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": true,
+    "num_series": 3,
+    "difficulty_score": 0.694,
+    "difficulty_tier": "hard"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": "Apr",
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0072,
+    "pixel_check_details": "Checked 24 elements via OpenCV pixel calibration; max_rel_error=0.0072 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences; 40-degree rotated x-axis labels; perceptually similar color shades across series; legend positioned outside the main plot area; missing horizontal gridlines; compact 7.5pt axis and tick typography."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ct_0076",
+  "seed": 420135,
+  "image_path": "samples/ct_0076.png",
+  "render_spec_path": "samples/ct_0076.render_spec.json",
+  "domain": "finance",
+  "chart_type": "line",
+  "question_type": "difference",
+  "question": "In 'Debt-to-EBITDA & Liquidity Performance', what is the difference between 'Mar' and 'Apr' ('Mar' minus 'Apr')? Answer with a number ($M).",
+  "answer": -2.4,
+  "answer_display": "-2.4",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "Mid-Market"
+  ],
+  "target_categories": [
+    "Mar",
+    "Apr"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx_1": 2,
+    "cat_idx_2": 3,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": true,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": true,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.165,
+    "difficulty_tier": "easy"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": -2.4,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0002,
+    "pixel_check_details": "Checked 5 elements via OpenCV pixel calibration; max_rel_error=0.0002 (tol=0.0600)"
+  },
+  "visual_trap_note": "Active visual traps: truncated non-zero y-axis exaggerating visual differences."
+}

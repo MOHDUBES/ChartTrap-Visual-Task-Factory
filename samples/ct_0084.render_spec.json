@@ -1,0 +1,165 @@
+{
+  "task_id": "ct_0084",
+  "chart_type": "line",
+  "is_donut": false,
+  "image_path": "samples/ct_0084.png",
+  "width_px": 1000,
+  "height_px": 650,
+  "dpi": 120,
+  "plot_bbox_px": [
+    100.0,
+    104.0,
+    960.0,
+    507.0
+  ],
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "x_tick_labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "x_tick_positions_px": [
+    139.09,
+    295.45,
+    451.82,
+    608.18,
+    764.55,
+    920.91
+  ],
+  "y_ticks": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0,
+    120.0
+  ],
+  "y_tick_positions_px": [
+    507.0,
+    443.75,
+    380.51,
+    317.26,
+    254.02,
+    190.77,
+    127.53
+  ],
+  "y_lim": [
+    0.0,
+    127.44
+  ],
+  "y_scale": "linear",
+  "y2_ticks": null,
+  "y2_tick_positions_px": null,
+  "y2_lim": null,
+  "series_specs": [
+    {
+      "name": "Northside Clinic",
+      "color_hex": "#2563EB",
+      "axis": "left",
+      "values": [
+        68.0,
+        72.3,
+        80.4,
+        90.1,
+        102.8,
+        108.0
+      ],
+      "x_values": null,
+      "pixel_points": [
+        [
+          139.09,
+          291.97
+        ],
+        [
+          295.45,
+          278.37
+        ],
+        [
+          451.82,
+          252.75
+        ],
+        [
+          608.18,
+          222.08
+        ],
+        [
+          764.55,
+          181.92
+        ],
+        [
+          920.91,
+          165.47
+        ]
+      ],
+      "bar_boxes_px": []
+    }
+  ],
+  "pie_slices": [],
+  "data_labels_drawn": false,
+  "legend_bbox_px": null,
+  "label_bboxes_px": [
+    [
+      111.83,
+      518.67,
+      139.09,
+      544.94
+    ],
+    [
+      264.99,
+      518.67,
+      295.45,
+      547.63
+    ],
+    [
+      420.73,
+      518.67,
+      451.82,
+      548.16
+    ],
+    [
+      578.62,
+      518.67,
+      608.18,
+      546.87
+    ],
+    [
+      731.16,
+      518.67,
+      764.55,
+      550.08
+    ],
+    [
+      892.88,
+      518.67,
+      920.91,
+      545.58
+    ]
+  ],
+  "font_size_pt": 10.0,
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.2,
+    "difficulty_tier": "easy"
+  }
+}

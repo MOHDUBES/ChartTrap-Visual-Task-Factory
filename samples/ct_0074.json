@@ -1,0 +1,56 @@
+{
+  "id": "ct_0074",
+  "seed": 420132,
+  "image_path": "samples/ct_0074.png",
+  "render_spec_path": "samples/ct_0074.render_spec.json",
+  "domain": "sales",
+  "chart_type": "dual_axis",
+  "question_type": "percent_change",
+  "question": "In 'Annual Recurring Revenue (ARR) Trajectory', what is the percentage change for 'Churn Rate (Epsilon Edge)' from 'Q1 '24' to 'Q4 '25'? Answer with a number (e.g., 25.0 for +25%, -10.5 for -10.5%).",
+  "answer": -51.69,
+  "answer_display": "-51.69%",
+  "answer_type": "numeric",
+  "tolerance": 0.04,
+  "tolerance_abs_floor": 1.0,
+  "target_series": [
+    "Churn Rate (Epsilon Edge)"
+  ],
+  "target_categories": [
+    "Q1 '24",
+    "Q4 '25"
+  ],
+  "metadata": {
+    "series_idx": 1,
+    "cat_idx_1": 0,
+    "cat_idx_2": 7,
+    "axis": "right"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": true,
+    "rotated_labels": false,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": true,
+    "num_series": 2,
+    "difficulty_score": 0.647,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": -51.69,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0101,
+    "pixel_check_details": "Checked 16 elements via OpenCV pixel calibration; max_rel_error=0.0101 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: dual left/right y-axes requiring series-to-axis matching; missing horizontal gridlines; no numeric data labels on marks; Gaussian blur, noise, and JPEG compression artifacts; compact 7.5pt axis and tick typography."
+}

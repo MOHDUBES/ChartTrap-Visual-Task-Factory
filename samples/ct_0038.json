@@ -1,0 +1,69 @@
+{
+  "id": "ct_0038",
+  "seed": 420069,
+  "image_path": "samples/ct_0038.png",
+  "render_spec_path": "samples/ct_0038.render_spec.json",
+  "domain": "finance",
+  "chart_type": "pie_donut",
+  "question_type": "rank_order",
+  "question": "In 'Regional Capital Allocation vs. Return', rank all business units by 'Operating Revenue' from highest to lowest. Answer as a comma-separated list.",
+  "answer": [
+    "Custody",
+    "Advisory",
+    "Payments",
+    "Lending",
+    "Wealth Mgmt"
+  ],
+  "answer_display": "Custody > Advisory > Payments > Lending > Wealth Mgmt",
+  "answer_type": "rank_list",
+  "tolerance": 0.0,
+  "tolerance_abs_floor": 0.0,
+  "target_series": [
+    "Operating Revenue"
+  ],
+  "target_categories": [
+    "Custody",
+    "Advisory",
+    "Payments",
+    "Lending",
+    "Wealth Mgmt"
+  ],
+  "metadata": {
+    "mode": "rank_categories",
+    "series_idx": 0
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": false,
+    "dual_axis": false,
+    "rotated_labels": false,
+    "similar_palette": true,
+    "far_legend": false,
+    "gridlines_on": false,
+    "data_labels_on": false,
+    "noise_blur_jpeg": true,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.518,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": [
+      "Custody",
+      "Advisory",
+      "Payments",
+      "Lending",
+      "Wealth Mgmt"
+    ],
+    "pixel_check_applicable": false,
+    "pixel_check_passed": null,
+    "pixel_check_measured_error_rel": null,
+    "pixel_check_details": "Pixel bar/marker check not applicable to pie_donut"
+  },
+  "visual_trap_note": "Active visual traps: perceptually similar color shades across series; missing horizontal gridlines; no numeric data labels on marks; Gaussian blur, noise, and JPEG compression artifacts."
+}

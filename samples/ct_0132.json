@@ -1,0 +1,56 @@
+{
+  "id": "ct_0132",
+  "seed": 420239,
+  "image_path": "samples/ct_0132.png",
+  "render_spec_path": "samples/ct_0132.render_spec.json",
+  "domain": "finance",
+  "chart_type": "line",
+  "question_type": "difference",
+  "question": "In 'Quarterly Operating Margin & Expense Breakdown', what is the difference between 'Q1 '25' and 'Q4 '24' ('Q1 '25' minus 'Q4 '24')? Answer with a number ($M).",
+  "answer": 452.9,
+  "answer_display": "452.9",
+  "answer_type": "numeric",
+  "tolerance": 0.02,
+  "tolerance_abs_floor": 0.5,
+  "target_series": [
+    "Public Sector"
+  ],
+  "target_categories": [
+    "Q1 '25",
+    "Q4 '24"
+  ],
+  "metadata": {
+    "series_idx": 0,
+    "cat_idx_1": 4,
+    "cat_idx_2": 3,
+    "axis": "left"
+  },
+  "knobs": {
+    "truncated_y_axis": false,
+    "log_scale": true,
+    "dual_axis": false,
+    "rotated_labels": true,
+    "similar_palette": false,
+    "far_legend": false,
+    "gridlines_on": true,
+    "data_labels_on": false,
+    "noise_blur_jpeg": false,
+    "small_font": false,
+    "num_series": 1,
+    "difficulty_score": 0.388,
+    "difficulty_tier": "medium"
+  },
+  "verification": {
+    "sufficiency_passed": true,
+    "sufficiency_reasons": [],
+    "ambiguity_passed": true,
+    "ambiguity_reasons": [],
+    "spec_rederivation_passed": true,
+    "spec_rederivation_value": 452.9,
+    "pixel_check_applicable": true,
+    "pixel_check_passed": true,
+    "pixel_check_measured_error_rel": 0.0046,
+    "pixel_check_details": "Checked 5 elements via OpenCV pixel calibration; max_rel_error=0.0046 (tol=0.0960)"
+  },
+  "visual_trap_note": "Active visual traps: logarithmic y-axis compressing large values; 40-degree rotated x-axis labels; no numeric data labels on marks."
+}
