@@ -1,7 +1,8 @@
 # ChartTrap — Automated Visual Task Factory
 
 **Author:** MOHD UBES  
-**Live Dashboard:** [https://your-project.vercel.app](https://your-project.vercel.app) _(replace after deploying `web/` to Vercel)_
+**GitHub Repository:** [MOHDUBES/ChartTrap-Visual-Task-Factory](https://github.com/MOHDUBES/ChartTrap-Visual-Task-Factory)  
+**Live Dashboard:** [chart-trap-visual-task-factory.vercel.app](https://chart-trap-visual-task-factory.vercel.app/)
 
 ChartTrap is an end-to-end **visual benchmark factory and evaluation dashboard** for testing how accurately multimodal AI models (VLMs) read real-world analytics charts.
 
@@ -249,8 +250,8 @@ Open `http://localhost:3000` in your browser.
 2. In **Vercel**, click **Add New... → Project** and **Import** your repository.
 3. Set **Root Directory** to `web`.
 4. Set **Framework Preset** to `Next.js` and **Node.js Version** to `20.x` (or newer).
-5. Leave Install Command (`npm ci`), Build Command (`npm run build`), Output Directory, and Environment Variables at defaults.
-6. Click **Deploy**, then replace the placeholder URL at the top of this README with your live Vercel URL.
+5. Leave Install Command (`npm ci`), Build Command (`npm run build`), Output Directory, and Environment Variables at defaults. (Root [`vercel.json`](vercel.json) also configures `npm --prefix web ci`, `npm --prefix web run build`, and `web/out` automatically if importing from repo root.)
+6. Click **Deploy** — live at [chart-trap-visual-task-factory.vercel.app](https://chart-trap-visual-task-factory.vercel.app/).
 
 ---
 
@@ -366,7 +367,8 @@ Visual Task Factory/
 ├── package.json                       # Convenience root scripts delegating to `web/`
 ├── pyproject.toml                     # Ruff lint rules
 ├── pytest.ini                         # Pytest paths & asyncio settings
-└── requirements.txt                   # Pinned Python dependencies
+├── requirements.txt                   # Pinned Python dependencies
+└── vercel.json                        # Root Vercel config building & exporting `web/`
 ```
 
 - [Technical Explanation & AI Usage Disclosure](docs/TECHNICAL_EXPLANATION.md)
